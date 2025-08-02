@@ -1,0 +1,2401 @@
+Operation, Library, Size, Time
+Creation time, eigen, 1000, 0.0433684
+Creation Virtual memory usage, eigen, 1000, 8019968
+Creation Physical memory usage, eigen, 1000, 8007680
+Access time, eigen, 1000, 0.0824412
+Access Virtual memory usage, eigen, 1000, 0
+Access Physical memory usage, eigen, 1000, 0
+Resize time, eigen, 1000, 0.171981
+Resize Virtual memory usage, eigen, 1000, 24043520
+Resize Physical memory usage, eigen, 1000, 23998464
+Access after resize time, eigen, 1000, 0.352791
+Access after resize Virtual memory usage, eigen, 1000, 0
+Access after resize Physical memory usage, eigen, 1000, 16384
+Creation time, eigen, 1000, 0.0417649
+Creation Virtual memory usage, eigen, 1000, 8024064
+Creation Physical memory usage, eigen, 1000, 8007680
+Access time, eigen, 1000, 0.0807542
+Access Virtual memory usage, eigen, 1000, 0
+Access Physical memory usage, eigen, 1000, 0
+Resize time, eigen, 1000, 0.175317
+Resize Virtual memory usage, eigen, 1000, 24043520
+Resize Physical memory usage, eigen, 1000, 23998464
+Access after resize time, eigen, 1000, 0.358924
+Access after resize Virtual memory usage, eigen, 1000, 0
+Access after resize Physical memory usage, eigen, 1000, 0
+Creation time, eigen, 1000, 0.0402614
+Creation Virtual memory usage, eigen, 1000, 8019968
+Creation Physical memory usage, eigen, 1000, 8007680
+Access time, eigen, 1000, 0.0850571
+Access Virtual memory usage, eigen, 1000, 0
+Access Physical memory usage, eigen, 1000, 0
+Resize time, eigen, 1000, 0.174746
+Resize Virtual memory usage, eigen, 1000, 24047616
+Resize Physical memory usage, eigen, 1000, 23998464
+Access after resize time, eigen, 1000, 0.364871
+Access after resize Virtual memory usage, eigen, 1000, 0
+Access after resize Physical memory usage, eigen, 1000, 0
+Creation time, eigen, 1000, 0.0433687
+Creation Virtual memory usage, eigen, 1000, 8015872
+Creation Physical memory usage, eigen, 1000, 8007680
+Access time, eigen, 1000, 0.0871092
+Access Virtual memory usage, eigen, 1000, 0
+Access Physical memory usage, eigen, 1000, 0
+Resize time, eigen, 1000, 0.174524
+Resize Virtual memory usage, eigen, 1000, 24047616
+Resize Physical memory usage, eigen, 1000, 23998464
+Access after resize time, eigen, 1000, 0.362902
+Access after resize Virtual memory usage, eigen, 1000, 0
+Access after resize Physical memory usage, eigen, 1000, 0
+Creation time, eigen, 1000, 0.0427278
+Creation Virtual memory usage, eigen, 1000, 8019968
+Creation Physical memory usage, eigen, 1000, 8007680
+Access time, eigen, 1000, 0.0844953
+Access Virtual memory usage, eigen, 1000, 0
+Access Physical memory usage, eigen, 1000, 0
+Resize time, eigen, 1000, 0.173576
+Resize Virtual memory usage, eigen, 1000, 24043520
+Resize Physical memory usage, eigen, 1000, 23998464
+Access after resize time, eigen, 1000, 0.349393
+Access after resize Virtual memory usage, eigen, 1000, 0
+Access after resize Physical memory usage, eigen, 1000, 0
+Creation time, eigen, 2000, 0.169969
+Creation Virtual memory usage, eigen, 2000, 32067584
+Creation Physical memory usage, eigen, 2000, 32006144
+Access time, eigen, 2000, 0.365692
+Access Virtual memory usage, eigen, 2000, 0
+Access Physical memory usage, eigen, 2000, 0
+Resize time, eigen, 2000, 0.710438
+Resize Virtual memory usage, eigen, 2000, 96190464
+Resize Physical memory usage, eigen, 2000, 96002048
+Access after resize time, eigen, 2000, 1.48693
+Access after resize Virtual memory usage, eigen, 2000, 0
+Access after resize Physical memory usage, eigen, 2000, 0
+Creation time, eigen, 2000, 0.193986
+Creation Virtual memory usage, eigen, 2000, 32067584
+Creation Physical memory usage, eigen, 2000, 32006144
+Access time, eigen, 2000, 0.35117
+Access Virtual memory usage, eigen, 2000, 0
+Access Physical memory usage, eigen, 2000, 0
+Resize time, eigen, 2000, 0.723243
+Resize Virtual memory usage, eigen, 2000, 96190464
+Resize Physical memory usage, eigen, 2000, 96002048
+Access after resize time, eigen, 2000, 1.50056
+Access after resize Virtual memory usage, eigen, 2000, 0
+Access after resize Physical memory usage, eigen, 2000, 0
+Creation time, eigen, 2000, 0.173809
+Creation Virtual memory usage, eigen, 2000, 32063488
+Creation Physical memory usage, eigen, 2000, 32006144
+Access time, eigen, 2000, 0.347266
+Access Virtual memory usage, eigen, 2000, 0
+Access Physical memory usage, eigen, 2000, 0
+Resize time, eigen, 2000, 0.734535
+Resize Virtual memory usage, eigen, 2000, 96190464
+Resize Physical memory usage, eigen, 2000, 96002048
+Access after resize time, eigen, 2000, 1.52664
+Access after resize Virtual memory usage, eigen, 2000, 0
+Access after resize Physical memory usage, eigen, 2000, 0
+Creation time, eigen, 2000, 0.179874
+Creation Virtual memory usage, eigen, 2000, 32067584
+Creation Physical memory usage, eigen, 2000, 32006144
+Access time, eigen, 2000, 0.369508
+Access Virtual memory usage, eigen, 2000, 0
+Access Physical memory usage, eigen, 2000, 0
+Resize time, eigen, 2000, 0.744472
+Resize Virtual memory usage, eigen, 2000, 96186368
+Resize Physical memory usage, eigen, 2000, 96002048
+Access after resize time, eigen, 2000, 1.54694
+Access after resize Virtual memory usage, eigen, 2000, 0
+Access after resize Physical memory usage, eigen, 2000, 0
+Creation time, eigen, 2000, 0.175304
+Creation Virtual memory usage, eigen, 2000, 32067584
+Creation Physical memory usage, eigen, 2000, 32006144
+Access time, eigen, 2000, 0.348559
+Access Virtual memory usage, eigen, 2000, 0
+Access Physical memory usage, eigen, 2000, 0
+Resize time, eigen, 2000, 0.719802
+Resize Virtual memory usage, eigen, 2000, 96190464
+Resize Physical memory usage, eigen, 2000, 96002048
+Access after resize time, eigen, 2000, 1.49161
+Access after resize Virtual memory usage, eigen, 2000, 0
+Access after resize Physical memory usage, eigen, 2000, 0
+Creation time, eigen, 3000, 0.398141
+Creation Virtual memory usage, eigen, 3000, 72146944
+Creation Physical memory usage, eigen, 3000, 72007680
+Access time, eigen, 3000, 0.818798
+Access Virtual memory usage, eigen, 3000, 0
+Access Physical memory usage, eigen, 3000, 0
+Resize time, eigen, 3000, 1.62525
+Resize Virtual memory usage, eigen, 3000, 216420352
+Resize Physical memory usage, eigen, 3000, 215998464
+Access after resize time, eigen, 3000, 3.35956
+Access after resize Virtual memory usage, eigen, 3000, 0
+Access after resize Physical memory usage, eigen, 3000, 0
+Creation time, eigen, 3000, 0.403347
+Creation Virtual memory usage, eigen, 3000, 72146944
+Creation Physical memory usage, eigen, 3000, 72007680
+Access time, eigen, 3000, 0.823507
+Access Virtual memory usage, eigen, 3000, 0
+Access Physical memory usage, eigen, 3000, 0
+Resize time, eigen, 3000, 1.60955
+Resize Virtual memory usage, eigen, 3000, 216420352
+Resize Physical memory usage, eigen, 3000, 215998464
+Access after resize time, eigen, 3000, 3.35045
+Access after resize Virtual memory usage, eigen, 3000, 0
+Access after resize Physical memory usage, eigen, 3000, 0
+Creation time, eigen, 3000, 0.397894
+Creation Virtual memory usage, eigen, 3000, 72142848
+Creation Physical memory usage, eigen, 3000, 72007680
+Access time, eigen, 3000, 0.826605
+Access Virtual memory usage, eigen, 3000, 0
+Access Physical memory usage, eigen, 3000, 0
+Resize time, eigen, 3000, 1.60233
+Resize Virtual memory usage, eigen, 3000, 216420352
+Resize Physical memory usage, eigen, 3000, 215998464
+Access after resize time, eigen, 3000, 3.33323
+Access after resize Virtual memory usage, eigen, 3000, 0
+Access after resize Physical memory usage, eigen, 3000, 0
+Creation time, eigen, 3000, 0.396537
+Creation Virtual memory usage, eigen, 3000, 72146944
+Creation Physical memory usage, eigen, 3000, 72007680
+Access time, eigen, 3000, 0.819668
+Access Virtual memory usage, eigen, 3000, 0
+Access Physical memory usage, eigen, 3000, 0
+Resize time, eigen, 3000, 1.61818
+Resize Virtual memory usage, eigen, 3000, 216424448
+Resize Physical memory usage, eigen, 3000, 215998464
+Access after resize time, eigen, 3000, 3.49275
+Access after resize Virtual memory usage, eigen, 3000, 0
+Access after resize Physical memory usage, eigen, 3000, 0
+Creation time, eigen, 3000, 0.413201
+Creation Virtual memory usage, eigen, 3000, 72142848
+Creation Physical memory usage, eigen, 3000, 72007680
+Access time, eigen, 3000, 0.837701
+Access Virtual memory usage, eigen, 3000, 0
+Access Physical memory usage, eigen, 3000, 0
+Resize time, eigen, 3000, 1.63564
+Resize Virtual memory usage, eigen, 3000, 216420352
+Resize Physical memory usage, eigen, 3000, 215998464
+Access after resize time, eigen, 3000, 3.3603
+Access after resize Virtual memory usage, eigen, 3000, 0
+Access after resize Physical memory usage, eigen, 3000, 0
+Creation time, eigen, 4000, 0.719327
+Creation Virtual memory usage, eigen, 4000, 128253952
+Creation Physical memory usage, eigen, 4000, 128008192
+Access time, eigen, 4000, 1.48469
+Access Virtual memory usage, eigen, 4000, 0
+Access Physical memory usage, eigen, 4000, 0
+Resize time, eigen, 4000, 2.91981
+Resize Virtual memory usage, eigen, 4000, 384757760
+Resize Physical memory usage, eigen, 4000, 384000000
+Access after resize time, eigen, 4000, 6.3667
+Access after resize Virtual memory usage, eigen, 4000, 0
+Access after resize Physical memory usage, eigen, 4000, 0
+Creation time, eigen, 4000, 0.699045
+Creation Virtual memory usage, eigen, 4000, 128253952
+Creation Physical memory usage, eigen, 4000, 128008192
+Access time, eigen, 4000, 1.5035
+Access Virtual memory usage, eigen, 4000, 0
+Access Physical memory usage, eigen, 4000, 0
+Resize time, eigen, 4000, 2.85397
+Resize Virtual memory usage, eigen, 4000, 384753664
+Resize Physical memory usage, eigen, 4000, 384000000
+Access after resize time, eigen, 4000, 6.41546
+Access after resize Virtual memory usage, eigen, 4000, 0
+Access after resize Physical memory usage, eigen, 4000, 0
+Creation time, eigen, 4000, 0.704777
+Creation Virtual memory usage, eigen, 4000, 128253952
+Creation Physical memory usage, eigen, 4000, 128008192
+Access time, eigen, 4000, 1.4984
+Access Virtual memory usage, eigen, 4000, 0
+Access Physical memory usage, eigen, 4000, 0
+Resize time, eigen, 4000, 2.8582
+Resize Virtual memory usage, eigen, 4000, 384749568
+Resize Physical memory usage, eigen, 4000, 384000000
+Access after resize time, eigen, 4000, 6.32539
+Access after resize Virtual memory usage, eigen, 4000, 0
+Access after resize Physical memory usage, eigen, 4000, 0
+Creation time, eigen, 4000, 0.709599
+Creation Virtual memory usage, eigen, 4000, 128253952
+Creation Physical memory usage, eigen, 4000, 128008192
+Access time, eigen, 4000, 1.49495
+Access Virtual memory usage, eigen, 4000, 0
+Access Physical memory usage, eigen, 4000, 0
+Resize time, eigen, 4000, 2.86506
+Resize Virtual memory usage, eigen, 4000, 384749568
+Resize Physical memory usage, eigen, 4000, 384000000
+Access after resize time, eigen, 4000, 6.41148
+Access after resize Virtual memory usage, eigen, 4000, 0
+Access after resize Physical memory usage, eigen, 4000, 0
+Creation time, eigen, 4000, 0.699721
+Creation Virtual memory usage, eigen, 4000, 128253952
+Creation Physical memory usage, eigen, 4000, 128008192
+Access time, eigen, 4000, 1.49051
+Access Virtual memory usage, eigen, 4000, 0
+Access Physical memory usage, eigen, 4000, 0
+Resize time, eigen, 4000, 2.86284
+Resize Virtual memory usage, eigen, 4000, 384753664
+Resize Physical memory usage, eigen, 4000, 384000000
+Access after resize time, eigen, 4000, 6.32825
+Access after resize Virtual memory usage, eigen, 4000, 0
+Access after resize Physical memory usage, eigen, 4000, 0
+Creation time, eigen, 5000, 1.12499
+Creation Virtual memory usage, eigen, 5000, 200392704
+Creation Physical memory usage, eigen, 5000, 200007680
+Access time, eigen, 5000, 2.28515
+Access Virtual memory usage, eigen, 5000, 0
+Access Physical memory usage, eigen, 5000, 0
+Resize time, eigen, 5000, 4.78458
+Resize Virtual memory usage, eigen, 5000, 601178112
+Resize Physical memory usage, eigen, 5000, 599998464
+Access after resize time, eigen, 5000, 9.85171
+Access after resize Virtual memory usage, eigen, 5000, 0
+Access after resize Physical memory usage, eigen, 5000, 0
+Creation time, eigen, 5000, 1.13473
+Creation Virtual memory usage, eigen, 5000, 200392704
+Creation Physical memory usage, eigen, 5000, 200007680
+Access time, eigen, 5000, 2.32087
+Access Virtual memory usage, eigen, 5000, 0
+Access Physical memory usage, eigen, 5000, 0
+Resize time, eigen, 5000, 4.7576
+Resize Virtual memory usage, eigen, 5000, 601174016
+Resize Physical memory usage, eigen, 5000, 599998464
+Access after resize time, eigen, 5000, 9.78292
+Access after resize Virtual memory usage, eigen, 5000, 0
+Access after resize Physical memory usage, eigen, 5000, 0
+Creation time, eigen, 5000, 1.12167
+Creation Virtual memory usage, eigen, 5000, 200392704
+Creation Physical memory usage, eigen, 5000, 200007680
+Access time, eigen, 5000, 2.28291
+Access Virtual memory usage, eigen, 5000, 0
+Access Physical memory usage, eigen, 5000, 0
+Resize time, eigen, 5000, 4.77179
+Resize Virtual memory usage, eigen, 5000, 601178112
+Resize Physical memory usage, eigen, 5000, 599998464
+Access after resize time, eigen, 5000, 10.132
+Access after resize Virtual memory usage, eigen, 5000, 0
+Access after resize Physical memory usage, eigen, 5000, 0
+Creation time, eigen, 5000, 1.15368
+Creation Virtual memory usage, eigen, 5000, 200392704
+Creation Physical memory usage, eigen, 5000, 200007680
+Access time, eigen, 5000, 2.35889
+Access Virtual memory usage, eigen, 5000, 0
+Access Physical memory usage, eigen, 5000, 0
+Resize time, eigen, 5000, 4.91379
+Resize Virtual memory usage, eigen, 5000, 601174016
+Resize Physical memory usage, eigen, 5000, 599998464
+Access after resize time, eigen, 5000, 10.1494
+Access after resize Virtual memory usage, eigen, 5000, 0
+Access after resize Physical memory usage, eigen, 5000, 0
+Creation time, eigen, 5000, 1.16568
+Creation Virtual memory usage, eigen, 5000, 200400896
+Creation Physical memory usage, eigen, 5000, 200007680
+Access time, eigen, 5000, 2.31199
+Access Virtual memory usage, eigen, 5000, 0
+Access Physical memory usage, eigen, 5000, 0
+Resize time, eigen, 5000, 4.80997
+Resize Virtual memory usage, eigen, 5000, 601169920
+Resize Physical memory usage, eigen, 5000, 599998464
+Access after resize time, eigen, 5000, 9.91447
+Access after resize Virtual memory usage, eigen, 5000, 0
+Access after resize Physical memory usage, eigen, 5000, 0
+Creation time, eigen, 6000, 1.59439
+Creation Virtual memory usage, eigen, 6000, 288563200
+Creation Physical memory usage, eigen, 6000, 288006144
+Access time, eigen, 6000, 3.35047
+Access Virtual memory usage, eigen, 6000, 0
+Access Physical memory usage, eigen, 6000, 0
+Resize time, eigen, 6000, 7.34963
+Resize Virtual memory usage, eigen, 6000, 865693696
+Resize Physical memory usage, eigen, 6000, 864002048
+Access after resize time, eigen, 6000, 15.1269
+Access after resize Virtual memory usage, eigen, 6000, 0
+Access after resize Physical memory usage, eigen, 6000, 0
+Creation time, eigen, 6000, 1.59553
+Creation Virtual memory usage, eigen, 6000, 288567296
+Creation Physical memory usage, eigen, 6000, 288006144
+Access time, eigen, 6000, 3.33257
+Access Virtual memory usage, eigen, 6000, 0
+Access Physical memory usage, eigen, 6000, 0
+Resize time, eigen, 6000, 7.36569
+Resize Virtual memory usage, eigen, 6000, 865693696
+Resize Physical memory usage, eigen, 6000, 864002048
+Access after resize time, eigen, 6000, 15.3131
+Access after resize Virtual memory usage, eigen, 6000, 0
+Access after resize Physical memory usage, eigen, 6000, 0
+Creation time, eigen, 6000, 1.60808
+Creation Virtual memory usage, eigen, 6000, 288563200
+Creation Physical memory usage, eigen, 6000, 288006144
+Access time, eigen, 6000, 3.34508
+Access Virtual memory usage, eigen, 6000, 0
+Access Physical memory usage, eigen, 6000, 0
+Resize time, eigen, 6000, 7.35199
+Resize Virtual memory usage, eigen, 6000, 865697792
+Resize Physical memory usage, eigen, 6000, 864006144
+Access after resize time, eigen, 6000, 15.1965
+Access after resize Virtual memory usage, eigen, 6000, 0
+Access after resize Physical memory usage, eigen, 6000, 0
+Creation time, eigen, 6000, 1.6217
+Creation Virtual memory usage, eigen, 6000, 288563200
+Creation Physical memory usage, eigen, 6000, 288006144
+Access time, eigen, 6000, 3.34301
+Access Virtual memory usage, eigen, 6000, 0
+Access Physical memory usage, eigen, 6000, 0
+Resize time, eigen, 6000, 7.37231
+Resize Virtual memory usage, eigen, 6000, 865697792
+Resize Physical memory usage, eigen, 6000, 864002048
+Access after resize time, eigen, 6000, 15.2736
+Access after resize Virtual memory usage, eigen, 6000, 0
+Access after resize Physical memory usage, eigen, 6000, 0
+Creation time, eigen, 6000, 1.62588
+Creation Virtual memory usage, eigen, 6000, 288567296
+Creation Physical memory usage, eigen, 6000, 288006144
+Access time, eigen, 6000, 3.34425
+Access Virtual memory usage, eigen, 6000, 0
+Access Physical memory usage, eigen, 6000, 0
+Resize time, eigen, 6000, 7.38914
+Resize Virtual memory usage, eigen, 6000, 865693696
+Resize Physical memory usage, eigen, 6000, 864002048
+Access after resize time, eigen, 6000, 15.1799
+Access after resize Virtual memory usage, eigen, 6000, 0
+Access after resize Physical memory usage, eigen, 6000, 0
+Creation time, eigen, 7000, 2.18285
+Creation Virtual memory usage, eigen, 7000, 392769536
+Creation Physical memory usage, eigen, 7000, 392007680
+Access time, eigen, 7000, 4.5252
+Access Virtual memory usage, eigen, 7000, 0
+Access Physical memory usage, eigen, 7000, 0
+Resize time, eigen, 7000, 10.1467
+Resize Virtual memory usage, eigen, 7000, 1178300416
+Resize Physical memory usage, eigen, 7000, 1175998464
+Access after resize time, eigen, 7000, 21.0775
+Access after resize Virtual memory usage, eigen, 7000, 0
+Access after resize Physical memory usage, eigen, 7000, 0
+Creation time, eigen, 7000, 2.23182
+Creation Virtual memory usage, eigen, 7000, 392769536
+Creation Physical memory usage, eigen, 7000, 392007680
+Access time, eigen, 7000, 4.67735
+Access Virtual memory usage, eigen, 7000, 0
+Access Physical memory usage, eigen, 7000, 0
+Resize time, eigen, 7000, 10.1253
+Resize Virtual memory usage, eigen, 7000, 1178300416
+Resize Physical memory usage, eigen, 7000, 1175998464
+Access after resize time, eigen, 7000, 20.4124
+Access after resize Virtual memory usage, eigen, 7000, 0
+Access after resize Physical memory usage, eigen, 7000, 0
+Creation time, eigen, 7000, 2.28459
+Creation Virtual memory usage, eigen, 7000, 392773632
+Creation Physical memory usage, eigen, 7000, 392007680
+Access time, eigen, 7000, 4.52721
+Access Virtual memory usage, eigen, 7000, 0
+Access Physical memory usage, eigen, 7000, 0
+Resize time, eigen, 7000, 10.1772
+Resize Virtual memory usage, eigen, 7000, 1178296320
+Resize Physical memory usage, eigen, 7000, 1175998464
+Access after resize time, eigen, 7000, 20.3387
+Access after resize Virtual memory usage, eigen, 7000, 0
+Access after resize Physical memory usage, eigen, 7000, 0
+Creation time, eigen, 7000, 2.23326
+Creation Virtual memory usage, eigen, 7000, 392773632
+Creation Physical memory usage, eigen, 7000, 392007680
+Access time, eigen, 7000, 4.53057
+Access Virtual memory usage, eigen, 7000, 0
+Access Physical memory usage, eigen, 7000, 0
+Resize time, eigen, 7000, 10.1241
+Resize Virtual memory usage, eigen, 7000, 1178296320
+Resize Physical memory usage, eigen, 7000, 1175998464
+Access after resize time, eigen, 7000, 20.3839
+Access after resize Virtual memory usage, eigen, 7000, 0
+Access after resize Physical memory usage, eigen, 7000, 0
+Creation time, eigen, 7000, 2.21099
+Creation Virtual memory usage, eigen, 7000, 392765440
+Creation Physical memory usage, eigen, 7000, 392007680
+Access time, eigen, 7000, 4.53118
+Access Virtual memory usage, eigen, 7000, 0
+Access Physical memory usage, eigen, 7000, 0
+Resize time, eigen, 7000, 10.1285
+Resize Virtual memory usage, eigen, 7000, 1178300416
+Resize Physical memory usage, eigen, 7000, 1175998464
+Access after resize time, eigen, 7000, 20.3687
+Access after resize Virtual memory usage, eigen, 7000, 0
+Access after resize Physical memory usage, eigen, 7000, 0
+Creation time, eigen, 8000, 2.89103
+Creation Virtual memory usage, eigen, 8000, 513007616
+Creation Physical memory usage, eigen, 8000, 512008192
+Access time, eigen, 8000, 6.40792
+Access Virtual memory usage, eigen, 8000, 0
+Access Physical memory usage, eigen, 8000, 0
+Resize time, eigen, 8000, 13.4429
+Resize Virtual memory usage, eigen, 8000, 1539010560
+Resize Physical memory usage, eigen, 8000, 1536004096
+Access after resize time, eigen, 8000, 34.3273
+Access after resize Virtual memory usage, eigen, 8000, 0
+Access after resize Physical memory usage, eigen, 8000, 0
+Creation time, eigen, 8000, 2.87056
+Creation Virtual memory usage, eigen, 8000, 513007616
+Creation Physical memory usage, eigen, 8000, 512008192
+Access time, eigen, 8000, 6.34806
+Access Virtual memory usage, eigen, 8000, 0
+Access Physical memory usage, eigen, 8000, 0
+Resize time, eigen, 8000, 13.4325
+Resize Virtual memory usage, eigen, 8000, 1539010560
+Resize Physical memory usage, eigen, 8000, 1536004096
+Access after resize time, eigen, 8000, 34.4856
+Access after resize Virtual memory usage, eigen, 8000, 0
+Access after resize Physical memory usage, eigen, 8000, 0
+Creation time, eigen, 8000, 2.94742
+Creation Virtual memory usage, eigen, 8000, 513011712
+Creation Physical memory usage, eigen, 8000, 512008192
+Access time, eigen, 8000, 6.34334
+Access Virtual memory usage, eigen, 8000, 0
+Access Physical memory usage, eigen, 8000, 0
+Resize time, eigen, 8000, 13.4813
+Resize Virtual memory usage, eigen, 8000, 1539002368
+Resize Physical memory usage, eigen, 8000, 1536004096
+Access after resize time, eigen, 8000, 34.3263
+Access after resize Virtual memory usage, eigen, 8000, 0
+Access after resize Physical memory usage, eigen, 8000, 0
+Creation time, eigen, 8000, 2.91115
+Creation Virtual memory usage, eigen, 8000, 513003520
+Creation Physical memory usage, eigen, 8000, 512008192
+Access time, eigen, 8000, 6.37905
+Access Virtual memory usage, eigen, 8000, 0
+Access Physical memory usage, eigen, 8000, 0
+Resize time, eigen, 8000, 13.4884
+Resize Virtual memory usage, eigen, 8000, 1539014656
+Resize Physical memory usage, eigen, 8000, 1536004096
+Access after resize time, eigen, 8000, 34.5186
+Access after resize Virtual memory usage, eigen, 8000, 0
+Access after resize Physical memory usage, eigen, 8000, 0
+Creation time, eigen, 8000, 2.86428
+Creation Virtual memory usage, eigen, 8000, 513011712
+Creation Physical memory usage, eigen, 8000, 512008192
+Access time, eigen, 8000, 6.38666
+Access Virtual memory usage, eigen, 8000, 0
+Access Physical memory usage, eigen, 8000, 0
+Resize time, eigen, 8000, 13.5073
+Resize Virtual memory usage, eigen, 8000, 1539002368
+Resize Physical memory usage, eigen, 8000, 1536004096
+Access after resize time, eigen, 8000, 34.4039
+Access after resize Virtual memory usage, eigen, 8000, 0
+Access after resize Physical memory usage, eigen, 8000, 0
+Creation time, eigen, 9000, 3.7884
+Creation Virtual memory usage, eigen, 9000, 649269248
+Creation Physical memory usage, eigen, 9000, 648007680
+Access time, eigen, 9000, 7.66784
+Access Virtual memory usage, eigen, 9000, 0
+Access Physical memory usage, eigen, 9000, 0
+Resize time, eigen, 9000, 16.8243
+Resize Virtual memory usage, eigen, 9000, 1947803648
+Resize Physical memory usage, eigen, 9000, 1943998464
+Access after resize time, eigen, 9000, 34.3433
+Access after resize Virtual memory usage, eigen, 9000, 0
+Access after resize Physical memory usage, eigen, 9000, 0
+Creation time, eigen, 9000, 3.74138
+Creation Virtual memory usage, eigen, 9000, 649269248
+Creation Physical memory usage, eigen, 9000, 648007680
+Access time, eigen, 9000, 7.6824
+Access Virtual memory usage, eigen, 9000, 0
+Access Physical memory usage, eigen, 9000, 0
+Resize time, eigen, 9000, 16.7866
+Resize Virtual memory usage, eigen, 9000, 1947803648
+Resize Physical memory usage, eigen, 9000, 1943998464
+Access after resize time, eigen, 9000, 34.1503
+Access after resize Virtual memory usage, eigen, 9000, 0
+Access after resize Physical memory usage, eigen, 9000, 0
+Creation time, eigen, 9000, 3.79214
+Creation Virtual memory usage, eigen, 9000, 649273344
+Creation Physical memory usage, eigen, 9000, 648007680
+Access time, eigen, 9000, 7.66727
+Access Virtual memory usage, eigen, 9000, 0
+Access Physical memory usage, eigen, 9000, 0
+Resize time, eigen, 9000, 16.9036
+Resize Virtual memory usage, eigen, 9000, 1947803648
+Resize Physical memory usage, eigen, 9000, 1943998464
+Access after resize time, eigen, 9000, 34.1623
+Access after resize Virtual memory usage, eigen, 9000, 0
+Access after resize Physical memory usage, eigen, 9000, 0
+Creation time, eigen, 9000, 3.72629
+Creation Virtual memory usage, eigen, 9000, 649273344
+Creation Physical memory usage, eigen, 9000, 648007680
+Access time, eigen, 9000, 7.66698
+Access Virtual memory usage, eigen, 9000, 0
+Access Physical memory usage, eigen, 9000, 0
+Resize time, eigen, 9000, 16.8354
+Resize Virtual memory usage, eigen, 9000, 1947799552
+Resize Physical memory usage, eigen, 9000, 1943998464
+Access after resize time, eigen, 9000, 35.1986
+Access after resize Virtual memory usage, eigen, 9000, 0
+Access after resize Physical memory usage, eigen, 9000, 0
+Creation time, eigen, 9000, 3.72965
+Creation Virtual memory usage, eigen, 9000, 649269248
+Creation Physical memory usage, eigen, 9000, 648007680
+Access time, eigen, 9000, 7.69614
+Access Virtual memory usage, eigen, 9000, 0
+Access Physical memory usage, eigen, 9000, 0
+Resize time, eigen, 9000, 16.8066
+Resize Virtual memory usage, eigen, 9000, 1947803648
+Resize Physical memory usage, eigen, 9000, 1943998464
+Access after resize time, eigen, 9000, 34.1811
+Access after resize Virtual memory usage, eigen, 9000, 0
+Access after resize Physical memory usage, eigen, 9000, 0
+Creation time, eigen, 10000, 4.79312
+Creation Virtual memory usage, eigen, 10000, 801570816
+Creation Physical memory usage, eigen, 10000, 800006144
+Access time, eigen, 10000, 9.84923
+Access Virtual memory usage, eigen, 10000, 0
+Access Physical memory usage, eigen, 10000, 0
+Resize time, eigen, 10000, 20.7632
+Resize Virtual memory usage, eigen, 10000, 2404696064
+Resize Physical memory usage, eigen, 10000, 2400002048
+Access after resize time, eigen, 10000, 44.6117
+Access after resize Virtual memory usage, eigen, 10000, 0
+Access after resize Physical memory usage, eigen, 10000, 0
+Creation time, eigen, 10000, 4.85377
+Creation Virtual memory usage, eigen, 10000, 801570816
+Creation Physical memory usage, eigen, 10000, 800006144
+Access time, eigen, 10000, 9.83361
+Access Virtual memory usage, eigen, 10000, 0
+Access Physical memory usage, eigen, 10000, 0
+Resize time, eigen, 10000, 20.6755
+Resize Virtual memory usage, eigen, 10000, 2404696064
+Resize Physical memory usage, eigen, 10000, 2400002048
+Access after resize time, eigen, 10000, 44.509
+Access after resize Virtual memory usage, eigen, 10000, 0
+Access after resize Physical memory usage, eigen, 10000, 0
+Creation time, eigen, 10000, 4.7584
+Creation Virtual memory usage, eigen, 10000, 801570816
+Creation Physical memory usage, eigen, 10000, 800006144
+Access time, eigen, 10000, 9.82246
+Access Virtual memory usage, eigen, 10000, 0
+Access Physical memory usage, eigen, 10000, 0
+Resize time, eigen, 10000, 20.7327
+Resize Virtual memory usage, eigen, 10000, 2404696064
+Resize Physical memory usage, eigen, 10000, 2400002048
+Access after resize time, eigen, 10000, 44.6611
+Access after resize Virtual memory usage, eigen, 10000, 0
+Access after resize Physical memory usage, eigen, 10000, 0
+Creation time, eigen, 10000, 4.80191
+Creation Virtual memory usage, eigen, 10000, 801566720
+Creation Physical memory usage, eigen, 10000, 800006144
+Access time, eigen, 10000, 9.8459
+Access Virtual memory usage, eigen, 10000, 0
+Access Physical memory usage, eigen, 10000, 0
+Resize time, eigen, 10000, 20.7541
+Resize Virtual memory usage, eigen, 10000, 2404700160
+Resize Physical memory usage, eigen, 10000, 2400002048
+Access after resize time, eigen, 10000, 44.3733
+Access after resize Virtual memory usage, eigen, 10000, 0
+Access after resize Physical memory usage, eigen, 10000, 0
+Creation time, eigen, 10000, 4.85255
+Creation Virtual memory usage, eigen, 10000, 801570816
+Creation Physical memory usage, eigen, 10000, 800006144
+Access time, eigen, 10000, 9.88648
+Access Virtual memory usage, eigen, 10000, 0
+Access Physical memory usage, eigen, 10000, 0
+Resize time, eigen, 10000, 20.6522
+Resize Virtual memory usage, eigen, 10000, 2404696064
+Resize Physical memory usage, eigen, 10000, 2400002048
+Access after resize time, eigen, 10000, 44.3634
+Access after resize Virtual memory usage, eigen, 10000, 0
+Access after resize Physical memory usage, eigen, 10000, 0
+Creation time, boost multiarray, 1000, 0.0449874
+Creation Virtual memory usage, boost multiarray, 1000, 8019968
+Creation Physical memory usage, boost multiarray, 1000, 8011776
+Access time, boost multiarray, 1000, 0.0705282
+Access Virtual memory usage, boost multiarray, 1000, 0
+Access Physical memory usage, boost multiarray, 1000, 0
+Resize time, boost multiarray, 1000, 0.240708
+Resize Virtual memory usage, boost multiarray, 1000, 24047616
+Resize Physical memory usage, boost multiarray, 1000, 23998464
+Access after resize time, boost multiarray, 1000, 0.239622
+Access after resize Virtual memory usage, boost multiarray, 1000, 0
+Access after resize Physical memory usage, boost multiarray, 1000, 16384
+Creation time, boost multiarray, 1000, 0.0427487
+Creation Virtual memory usage, boost multiarray, 1000, 8019968
+Creation Physical memory usage, boost multiarray, 1000, 8011776
+Access time, boost multiarray, 1000, 0.0597545
+Access Virtual memory usage, boost multiarray, 1000, 0
+Access Physical memory usage, boost multiarray, 1000, 0
+Resize time, boost multiarray, 1000, 0.210678
+Resize Virtual memory usage, boost multiarray, 1000, 24047616
+Resize Physical memory usage, boost multiarray, 1000, 23998464
+Access after resize time, boost multiarray, 1000, 0.235663
+Access after resize Virtual memory usage, boost multiarray, 1000, 0
+Access after resize Physical memory usage, boost multiarray, 1000, 0
+Creation time, boost multiarray, 1000, 0.0427935
+Creation Virtual memory usage, boost multiarray, 1000, 8019968
+Creation Physical memory usage, boost multiarray, 1000, 8011776
+Access time, boost multiarray, 1000, 0.0593495
+Access Virtual memory usage, boost multiarray, 1000, 0
+Access Physical memory usage, boost multiarray, 1000, 0
+Resize time, boost multiarray, 1000, 0.205891
+Resize Virtual memory usage, boost multiarray, 1000, 24047616
+Resize Physical memory usage, boost multiarray, 1000, 23998464
+Access after resize time, boost multiarray, 1000, 0.236473
+Access after resize Virtual memory usage, boost multiarray, 1000, 0
+Access after resize Physical memory usage, boost multiarray, 1000, 0
+Creation time, boost multiarray, 1000, 0.0422342
+Creation Virtual memory usage, boost multiarray, 1000, 8019968
+Creation Physical memory usage, boost multiarray, 1000, 8011776
+Access time, boost multiarray, 1000, 0.0588935
+Access Virtual memory usage, boost multiarray, 1000, 0
+Access Physical memory usage, boost multiarray, 1000, 0
+Resize time, boost multiarray, 1000, 0.209824
+Resize Virtual memory usage, boost multiarray, 1000, 24047616
+Resize Physical memory usage, boost multiarray, 1000, 23998464
+Access after resize time, boost multiarray, 1000, 0.238516
+Access after resize Virtual memory usage, boost multiarray, 1000, 0
+Access after resize Physical memory usage, boost multiarray, 1000, 0
+Creation time, boost multiarray, 1000, 0.0447797
+Creation Virtual memory usage, boost multiarray, 1000, 8019968
+Creation Physical memory usage, boost multiarray, 1000, 8011776
+Access time, boost multiarray, 1000, 0.0593949
+Access Virtual memory usage, boost multiarray, 1000, 0
+Access Physical memory usage, boost multiarray, 1000, 0
+Resize time, boost multiarray, 1000, 0.204293
+Resize Virtual memory usage, boost multiarray, 1000, 24047616
+Resize Physical memory usage, boost multiarray, 1000, 23998464
+Access after resize time, boost multiarray, 1000, 0.233876
+Access after resize Virtual memory usage, boost multiarray, 1000, 0
+Access after resize Physical memory usage, boost multiarray, 1000, 0
+Creation time, boost multiarray, 2000, 0.165611
+Creation Virtual memory usage, boost multiarray, 2000, 32063488
+Creation Physical memory usage, boost multiarray, 2000, 32010240
+Access time, boost multiarray, 2000, 0.233356
+Access Virtual memory usage, boost multiarray, 2000, 0
+Access Physical memory usage, boost multiarray, 2000, 0
+Resize time, boost multiarray, 2000, 0.825105
+Resize Virtual memory usage, boost multiarray, 2000, 96194560
+Resize Physical memory usage, boost multiarray, 2000, 96002048
+Access after resize time, boost multiarray, 2000, 0.932481
+Access after resize Virtual memory usage, boost multiarray, 2000, 0
+Access after resize Physical memory usage, boost multiarray, 2000, 0
+Creation time, boost multiarray, 2000, 0.165651
+Creation Virtual memory usage, boost multiarray, 2000, 32063488
+Creation Physical memory usage, boost multiarray, 2000, 32010240
+Access time, boost multiarray, 2000, 0.232912
+Access Virtual memory usage, boost multiarray, 2000, 0
+Access Physical memory usage, boost multiarray, 2000, 0
+Resize time, boost multiarray, 2000, 0.826712
+Resize Virtual memory usage, boost multiarray, 2000, 96194560
+Resize Physical memory usage, boost multiarray, 2000, 96002048
+Access after resize time, boost multiarray, 2000, 0.929411
+Access after resize Virtual memory usage, boost multiarray, 2000, 0
+Access after resize Physical memory usage, boost multiarray, 2000, 0
+Creation time, boost multiarray, 2000, 0.167799
+Creation Virtual memory usage, boost multiarray, 2000, 32063488
+Creation Physical memory usage, boost multiarray, 2000, 32010240
+Access time, boost multiarray, 2000, 0.234304
+Access Virtual memory usage, boost multiarray, 2000, 0
+Access Physical memory usage, boost multiarray, 2000, 0
+Resize time, boost multiarray, 2000, 0.826182
+Resize Virtual memory usage, boost multiarray, 2000, 96194560
+Resize Physical memory usage, boost multiarray, 2000, 96002048
+Access after resize time, boost multiarray, 2000, 0.935403
+Access after resize Virtual memory usage, boost multiarray, 2000, 0
+Access after resize Physical memory usage, boost multiarray, 2000, 0
+Creation time, boost multiarray, 2000, 0.168277
+Creation Virtual memory usage, boost multiarray, 2000, 32063488
+Creation Physical memory usage, boost multiarray, 2000, 32010240
+Access time, boost multiarray, 2000, 0.231987
+Access Virtual memory usage, boost multiarray, 2000, 0
+Access Physical memory usage, boost multiarray, 2000, 0
+Resize time, boost multiarray, 2000, 0.82533
+Resize Virtual memory usage, boost multiarray, 2000, 96198656
+Resize Physical memory usage, boost multiarray, 2000, 96002048
+Access after resize time, boost multiarray, 2000, 0.940889
+Access after resize Virtual memory usage, boost multiarray, 2000, 0
+Access after resize Physical memory usage, boost multiarray, 2000, 0
+Creation time, boost multiarray, 2000, 0.165308
+Creation Virtual memory usage, boost multiarray, 2000, 32067584
+Creation Physical memory usage, boost multiarray, 2000, 32010240
+Access time, boost multiarray, 2000, 0.232773
+Access Virtual memory usage, boost multiarray, 2000, 0
+Access Physical memory usage, boost multiarray, 2000, 0
+Resize time, boost multiarray, 2000, 0.823506
+Resize Virtual memory usage, boost multiarray, 2000, 96190464
+Resize Physical memory usage, boost multiarray, 2000, 96002048
+Access after resize time, boost multiarray, 2000, 0.928358
+Access after resize Virtual memory usage, boost multiarray, 2000, 0
+Access after resize Physical memory usage, boost multiarray, 2000, 0
+Creation time, boost multiarray, 3000, 0.372067
+Creation Virtual memory usage, boost multiarray, 3000, 72146944
+Creation Physical memory usage, boost multiarray, 3000, 72011776
+Access time, boost multiarray, 3000, 0.529957
+Access Virtual memory usage, boost multiarray, 3000, 0
+Access Physical memory usage, boost multiarray, 3000, 0
+Resize time, boost multiarray, 3000, 1.84824
+Resize Virtual memory usage, boost multiarray, 3000, 216424448
+Resize Physical memory usage, boost multiarray, 3000, 215998464
+Access after resize time, boost multiarray, 3000, 2.09734
+Access after resize Virtual memory usage, boost multiarray, 3000, 0
+Access after resize Physical memory usage, boost multiarray, 3000, 0
+Creation time, boost multiarray, 3000, 0.373577
+Creation Virtual memory usage, boost multiarray, 3000, 72142848
+Creation Physical memory usage, boost multiarray, 3000, 72011776
+Access time, boost multiarray, 3000, 0.526953
+Access Virtual memory usage, boost multiarray, 3000, 0
+Access Physical memory usage, boost multiarray, 3000, 0
+Resize time, boost multiarray, 3000, 1.84656
+Resize Virtual memory usage, boost multiarray, 3000, 216432640
+Resize Physical memory usage, boost multiarray, 3000, 215998464
+Access after resize time, boost multiarray, 3000, 2.10118
+Access after resize Virtual memory usage, boost multiarray, 3000, 0
+Access after resize Physical memory usage, boost multiarray, 3000, 0
+Creation time, boost multiarray, 3000, 0.377717
+Creation Virtual memory usage, boost multiarray, 3000, 72142848
+Creation Physical memory usage, boost multiarray, 3000, 72011776
+Access time, boost multiarray, 3000, 0.526571
+Access Virtual memory usage, boost multiarray, 3000, 0
+Access Physical memory usage, boost multiarray, 3000, 0
+Resize time, boost multiarray, 3000, 1.83766
+Resize Virtual memory usage, boost multiarray, 3000, 216428544
+Resize Physical memory usage, boost multiarray, 3000, 215998464
+Access after resize time, boost multiarray, 3000, 2.15425
+Access after resize Virtual memory usage, boost multiarray, 3000, 0
+Access after resize Physical memory usage, boost multiarray, 3000, 0
+Creation time, boost multiarray, 3000, 0.374431
+Creation Virtual memory usage, boost multiarray, 3000, 72142848
+Creation Physical memory usage, boost multiarray, 3000, 72011776
+Access time, boost multiarray, 3000, 0.528726
+Access Virtual memory usage, boost multiarray, 3000, 0
+Access Physical memory usage, boost multiarray, 3000, 0
+Resize time, boost multiarray, 3000, 1.85056
+Resize Virtual memory usage, boost multiarray, 3000, 216424448
+Resize Physical memory usage, boost multiarray, 3000, 215998464
+Access after resize time, boost multiarray, 3000, 2.09483
+Access after resize Virtual memory usage, boost multiarray, 3000, 0
+Access after resize Physical memory usage, boost multiarray, 3000, 0
+Creation time, boost multiarray, 3000, 0.373496
+Creation Virtual memory usage, boost multiarray, 3000, 72151040
+Creation Physical memory usage, boost multiarray, 3000, 72011776
+Access time, boost multiarray, 3000, 0.524899
+Access Virtual memory usage, boost multiarray, 3000, 0
+Access Physical memory usage, boost multiarray, 3000, 0
+Resize time, boost multiarray, 3000, 2.10784
+Resize Virtual memory usage, boost multiarray, 3000, 216420352
+Resize Physical memory usage, boost multiarray, 3000, 215998464
+Access after resize time, boost multiarray, 3000, 2.13943
+Access after resize Virtual memory usage, boost multiarray, 3000, 0
+Access after resize Physical memory usage, boost multiarray, 3000, 0
+Creation time, boost multiarray, 4000, 0.670346
+Creation Virtual memory usage, boost multiarray, 4000, 128258048
+Creation Physical memory usage, boost multiarray, 4000, 128012288
+Access time, boost multiarray, 4000, 0.941873
+Access Virtual memory usage, boost multiarray, 4000, 0
+Access Physical memory usage, boost multiarray, 4000, 0
+Resize time, boost multiarray, 4000, 3.31347
+Resize Virtual memory usage, boost multiarray, 4000, 384753664
+Resize Physical memory usage, boost multiarray, 4000, 384000000
+Access after resize time, boost multiarray, 4000, 3.70573
+Access after resize Virtual memory usage, boost multiarray, 4000, 0
+Access after resize Physical memory usage, boost multiarray, 4000, 0
+Creation time, boost multiarray, 4000, 0.66483
+Creation Virtual memory usage, boost multiarray, 4000, 128258048
+Creation Physical memory usage, boost multiarray, 4000, 128012288
+Access time, boost multiarray, 4000, 0.935138
+Access Virtual memory usage, boost multiarray, 4000, 0
+Access Physical memory usage, boost multiarray, 4000, 0
+Resize time, boost multiarray, 4000, 3.27366
+Resize Virtual memory usage, boost multiarray, 4000, 384749568
+Resize Physical memory usage, boost multiarray, 4000, 384000000
+Access after resize time, boost multiarray, 4000, 3.70993
+Access after resize Virtual memory usage, boost multiarray, 4000, 0
+Access after resize Physical memory usage, boost multiarray, 4000, 0
+Creation time, boost multiarray, 4000, 0.663438
+Creation Virtual memory usage, boost multiarray, 4000, 128253952
+Creation Physical memory usage, boost multiarray, 4000, 128012288
+Access time, boost multiarray, 4000, 0.94495
+Access Virtual memory usage, boost multiarray, 4000, 0
+Access Physical memory usage, boost multiarray, 4000, 0
+Resize time, boost multiarray, 4000, 3.27386
+Resize Virtual memory usage, boost multiarray, 4000, 384757760
+Resize Physical memory usage, boost multiarray, 4000, 384000000
+Access after resize time, boost multiarray, 4000, 3.6987
+Access after resize Virtual memory usage, boost multiarray, 4000, 0
+Access after resize Physical memory usage, boost multiarray, 4000, 0
+Creation time, boost multiarray, 4000, 0.661682
+Creation Virtual memory usage, boost multiarray, 4000, 128253952
+Creation Physical memory usage, boost multiarray, 4000, 128012288
+Access time, boost multiarray, 4000, 0.931477
+Access Virtual memory usage, boost multiarray, 4000, 0
+Access Physical memory usage, boost multiarray, 4000, 0
+Resize time, boost multiarray, 4000, 3.26586
+Resize Virtual memory usage, boost multiarray, 4000, 384753664
+Resize Physical memory usage, boost multiarray, 4000, 384000000
+Access after resize time, boost multiarray, 4000, 3.70592
+Access after resize Virtual memory usage, boost multiarray, 4000, 0
+Access after resize Physical memory usage, boost multiarray, 4000, 0
+Creation time, boost multiarray, 4000, 0.660798
+Creation Virtual memory usage, boost multiarray, 4000, 128253952
+Creation Physical memory usage, boost multiarray, 4000, 128012288
+Access time, boost multiarray, 4000, 0.928954
+Access Virtual memory usage, boost multiarray, 4000, 0
+Access Physical memory usage, boost multiarray, 4000, 0
+Resize time, boost multiarray, 4000, 3.26872
+Resize Virtual memory usage, boost multiarray, 4000, 384753664
+Resize Physical memory usage, boost multiarray, 4000, 384000000
+Access after resize time, boost multiarray, 4000, 3.7164
+Access after resize Virtual memory usage, boost multiarray, 4000, 0
+Access after resize Physical memory usage, boost multiarray, 4000, 0
+Creation time, boost multiarray, 5000, 1.03596
+Creation Virtual memory usage, boost multiarray, 5000, 200392704
+Creation Physical memory usage, boost multiarray, 5000, 200011776
+Access time, boost multiarray, 5000, 1.44664
+Access Virtual memory usage, boost multiarray, 5000, 0
+Access Physical memory usage, boost multiarray, 5000, 0
+Resize time, boost multiarray, 5000, 5.13478
+Resize Virtual memory usage, boost multiarray, 5000, 601178112
+Resize Physical memory usage, boost multiarray, 5000, 599998464
+Access after resize time, boost multiarray, 5000, 5.79734
+Access after resize Virtual memory usage, boost multiarray, 5000, 0
+Access after resize Physical memory usage, boost multiarray, 5000, 0
+Creation time, boost multiarray, 5000, 1.0509
+Creation Virtual memory usage, boost multiarray, 5000, 200396800
+Creation Physical memory usage, boost multiarray, 5000, 200011776
+Access time, boost multiarray, 5000, 1.45987
+Access Virtual memory usage, boost multiarray, 5000, 0
+Access Physical memory usage, boost multiarray, 5000, 0
+Resize time, boost multiarray, 5000, 5.13952
+Resize Virtual memory usage, boost multiarray, 5000, 601174016
+Resize Physical memory usage, boost multiarray, 5000, 599998464
+Access after resize time, boost multiarray, 5000, 5.80819
+Access after resize Virtual memory usage, boost multiarray, 5000, 0
+Access after resize Physical memory usage, boost multiarray, 5000, 0
+Creation time, boost multiarray, 5000, 1.04861
+Creation Virtual memory usage, boost multiarray, 5000, 200400896
+Creation Physical memory usage, boost multiarray, 5000, 200011776
+Access time, boost multiarray, 5000, 1.44921
+Access Virtual memory usage, boost multiarray, 5000, 0
+Access Physical memory usage, boost multiarray, 5000, 0
+Resize time, boost multiarray, 5000, 5.10336
+Resize Virtual memory usage, boost multiarray, 5000, 601169920
+Resize Physical memory usage, boost multiarray, 5000, 599998464
+Access after resize time, boost multiarray, 5000, 5.79745
+Access after resize Virtual memory usage, boost multiarray, 5000, 0
+Access after resize Physical memory usage, boost multiarray, 5000, 0
+Creation time, boost multiarray, 5000, 1.04888
+Creation Virtual memory usage, boost multiarray, 5000, 200396800
+Creation Physical memory usage, boost multiarray, 5000, 200011776
+Access time, boost multiarray, 5000, 1.44911
+Access Virtual memory usage, boost multiarray, 5000, 0
+Access Physical memory usage, boost multiarray, 5000, 0
+Resize time, boost multiarray, 5000, 5.11901
+Resize Virtual memory usage, boost multiarray, 5000, 601174016
+Resize Physical memory usage, boost multiarray, 5000, 599998464
+Access after resize time, boost multiarray, 5000, 5.78735
+Access after resize Virtual memory usage, boost multiarray, 5000, 0
+Access after resize Physical memory usage, boost multiarray, 5000, 0
+Creation time, boost multiarray, 5000, 1.04084
+Creation Virtual memory usage, boost multiarray, 5000, 200396800
+Creation Physical memory usage, boost multiarray, 5000, 200011776
+Access time, boost multiarray, 5000, 1.44809
+Access Virtual memory usage, boost multiarray, 5000, 0
+Access Physical memory usage, boost multiarray, 5000, 0
+Resize time, boost multiarray, 5000, 5.10853
+Resize Virtual memory usage, boost multiarray, 5000, 601169920
+Resize Physical memory usage, boost multiarray, 5000, 599998464
+Access after resize time, boost multiarray, 5000, 5.83167
+Access after resize Virtual memory usage, boost multiarray, 5000, 0
+Access after resize Physical memory usage, boost multiarray, 5000, 0
+Creation time, boost multiarray, 6000, 1.49356
+Creation Virtual memory usage, boost multiarray, 6000, 288563200
+Creation Physical memory usage, boost multiarray, 6000, 288010240
+Access time, boost multiarray, 6000, 2.08091
+Access Virtual memory usage, boost multiarray, 6000, 0
+Access Physical memory usage, boost multiarray, 6000, 0
+Resize time, boost multiarray, 6000, 7.36789
+Resize Virtual memory usage, boost multiarray, 6000, 865697792
+Resize Physical memory usage, boost multiarray, 6000, 864002048
+Access after resize time, boost multiarray, 6000, 8.34842
+Access after resize Virtual memory usage, boost multiarray, 6000, 0
+Access after resize Physical memory usage, boost multiarray, 6000, 0
+Creation time, boost multiarray, 6000, 1.4947
+Creation Virtual memory usage, boost multiarray, 6000, 288563200
+Creation Physical memory usage, boost multiarray, 6000, 288010240
+Access time, boost multiarray, 6000, 2.0853
+Access Virtual memory usage, boost multiarray, 6000, 0
+Access Physical memory usage, boost multiarray, 6000, 0
+Resize time, boost multiarray, 6000, 7.35071
+Resize Virtual memory usage, boost multiarray, 6000, 865697792
+Resize Physical memory usage, boost multiarray, 6000, 864002048
+Access after resize time, boost multiarray, 6000, 8.34878
+Access after resize Virtual memory usage, boost multiarray, 6000, 0
+Access after resize Physical memory usage, boost multiarray, 6000, 0
+Creation time, boost multiarray, 6000, 1.50307
+Creation Virtual memory usage, boost multiarray, 6000, 288571392
+Creation Physical memory usage, boost multiarray, 6000, 288010240
+Access time, boost multiarray, 6000, 2.0872
+Access Virtual memory usage, boost multiarray, 6000, 0
+Access Physical memory usage, boost multiarray, 6000, 0
+Resize time, boost multiarray, 6000, 7.36472
+Resize Virtual memory usage, boost multiarray, 6000, 865689600
+Resize Physical memory usage, boost multiarray, 6000, 864002048
+Access after resize time, boost multiarray, 6000, 8.62533
+Access after resize Virtual memory usage, boost multiarray, 6000, 0
+Access after resize Physical memory usage, boost multiarray, 6000, 0
+Creation time, boost multiarray, 6000, 1.53325
+Creation Virtual memory usage, boost multiarray, 6000, 288567296
+Creation Physical memory usage, boost multiarray, 6000, 288010240
+Access time, boost multiarray, 6000, 2.15046
+Access Virtual memory usage, boost multiarray, 6000, 0
+Access Physical memory usage, boost multiarray, 6000, 0
+Resize time, boost multiarray, 6000, 7.58672
+Resize Virtual memory usage, boost multiarray, 6000, 865705984
+Resize Physical memory usage, boost multiarray, 6000, 864006144
+Access after resize time, boost multiarray, 6000, 8.33512
+Access after resize Virtual memory usage, boost multiarray, 6000, 0
+Access after resize Physical memory usage, boost multiarray, 6000, 0
+Creation time, boost multiarray, 6000, 1.5028
+Creation Virtual memory usage, boost multiarray, 6000, 288563200
+Creation Physical memory usage, boost multiarray, 6000, 288010240
+Access time, boost multiarray, 6000, 2.08565
+Access Virtual memory usage, boost multiarray, 6000, 0
+Access Physical memory usage, boost multiarray, 6000, 0
+Resize time, boost multiarray, 6000, 7.38903
+Resize Virtual memory usage, boost multiarray, 6000, 865697792
+Resize Physical memory usage, boost multiarray, 6000, 864002048
+Access after resize time, boost multiarray, 6000, 8.33423
+Access after resize Virtual memory usage, boost multiarray, 6000, 0
+Access after resize Physical memory usage, boost multiarray, 6000, 0
+Creation time, boost multiarray, 7000, 2.03974
+Creation Virtual memory usage, boost multiarray, 7000, 392769536
+Creation Physical memory usage, boost multiarray, 7000, 392011776
+Access time, boost multiarray, 7000, 2.8329
+Access Virtual memory usage, boost multiarray, 7000, 0
+Access Physical memory usage, boost multiarray, 7000, 0
+Resize time, boost multiarray, 7000, 9.99256
+Resize Virtual memory usage, boost multiarray, 7000, 1178308608
+Resize Physical memory usage, boost multiarray, 7000, 1176002560
+Access after resize time, boost multiarray, 7000, 11.4403
+Access after resize Virtual memory usage, boost multiarray, 7000, 0
+Access after resize Physical memory usage, boost multiarray, 7000, 0
+Creation time, boost multiarray, 7000, 2.06197
+Creation Virtual memory usage, boost multiarray, 7000, 392773632
+Creation Physical memory usage, boost multiarray, 7000, 392011776
+Access time, boost multiarray, 7000, 2.8771
+Access Virtual memory usage, boost multiarray, 7000, 0
+Access Physical memory usage, boost multiarray, 7000, 0
+Resize time, boost multiarray, 7000, 10.0161
+Resize Virtual memory usage, boost multiarray, 7000, 1178300416
+Resize Physical memory usage, boost multiarray, 7000, 1176002560
+Access after resize time, boost multiarray, 7000, 11.4036
+Access after resize Virtual memory usage, boost multiarray, 7000, 0
+Access after resize Physical memory usage, boost multiarray, 7000, 0
+Creation time, boost multiarray, 7000, 2.04058
+Creation Virtual memory usage, boost multiarray, 7000, 392773632
+Creation Physical memory usage, boost multiarray, 7000, 392011776
+Access time, boost multiarray, 7000, 2.82741
+Access Virtual memory usage, boost multiarray, 7000, 0
+Access Physical memory usage, boost multiarray, 7000, 0
+Resize time, boost multiarray, 7000, 9.99467
+Resize Virtual memory usage, boost multiarray, 7000, 1178304512
+Resize Physical memory usage, boost multiarray, 7000, 1176002560
+Access after resize time, boost multiarray, 7000, 11.387
+Access after resize Virtual memory usage, boost multiarray, 7000, 0
+Access after resize Physical memory usage, boost multiarray, 7000, 0
+Creation time, boost multiarray, 7000, 2.03838
+Creation Virtual memory usage, boost multiarray, 7000, 392773632
+Creation Physical memory usage, boost multiarray, 7000, 392011776
+Access time, boost multiarray, 7000, 2.84708
+Access Virtual memory usage, boost multiarray, 7000, 0
+Access Physical memory usage, boost multiarray, 7000, 0
+Resize time, boost multiarray, 7000, 10.0332
+Resize Virtual memory usage, boost multiarray, 7000, 1178300416
+Resize Physical memory usage, boost multiarray, 7000, 1175998464
+Access after resize time, boost multiarray, 7000, 11.3508
+Access after resize Virtual memory usage, boost multiarray, 7000, 0
+Access after resize Physical memory usage, boost multiarray, 7000, 0
+Creation time, boost multiarray, 7000, 2.05843
+Creation Virtual memory usage, boost multiarray, 7000, 392773632
+Creation Physical memory usage, boost multiarray, 7000, 392011776
+Access time, boost multiarray, 7000, 2.84331
+Access Virtual memory usage, boost multiarray, 7000, 0
+Access Physical memory usage, boost multiarray, 7000, 0
+Resize time, boost multiarray, 7000, 10.0504
+Resize Virtual memory usage, boost multiarray, 7000, 1178308608
+Resize Physical memory usage, boost multiarray, 7000, 1176002560
+Access after resize time, boost multiarray, 7000, 11.3353
+Access after resize Virtual memory usage, boost multiarray, 7000, 0
+Access after resize Physical memory usage, boost multiarray, 7000, 0
+Creation time, boost multiarray, 8000, 2.66304
+Creation Virtual memory usage, boost multiarray, 8000, 513011712
+Creation Physical memory usage, boost multiarray, 8000, 512012288
+Access time, boost multiarray, 8000, 3.7382
+Access Virtual memory usage, boost multiarray, 8000, 0
+Access Physical memory usage, boost multiarray, 8000, 0
+Resize time, boost multiarray, 8000, 13.0972
+Resize Virtual memory usage, boost multiarray, 8000, 1539006464
+Resize Physical memory usage, boost multiarray, 8000, 1536004096
+Access after resize time, boost multiarray, 8000, 14.8275
+Access after resize Virtual memory usage, boost multiarray, 8000, 0
+Access after resize Physical memory usage, boost multiarray, 8000, 0
+Creation time, boost multiarray, 8000, 2.67404
+Creation Virtual memory usage, boost multiarray, 8000, 513011712
+Creation Physical memory usage, boost multiarray, 8000, 512012288
+Access time, boost multiarray, 8000, 3.70045
+Access Virtual memory usage, boost multiarray, 8000, 0
+Access Physical memory usage, boost multiarray, 8000, 0
+Resize time, boost multiarray, 8000, 13.0848
+Resize Virtual memory usage, boost multiarray, 8000, 1539006464
+Resize Physical memory usage, boost multiarray, 8000, 1536004096
+Access after resize time, boost multiarray, 8000, 14.8742
+Access after resize Virtual memory usage, boost multiarray, 8000, 0
+Access after resize Physical memory usage, boost multiarray, 8000, 0
+Creation time, boost multiarray, 8000, 2.67091
+Creation Virtual memory usage, boost multiarray, 8000, 513011712
+Creation Physical memory usage, boost multiarray, 8000, 512012288
+Access time, boost multiarray, 8000, 3.71705
+Access Virtual memory usage, boost multiarray, 8000, 0
+Access Physical memory usage, boost multiarray, 8000, 0
+Resize time, boost multiarray, 8000, 13.1333
+Resize Virtual memory usage, boost multiarray, 8000, 1539006464
+Resize Physical memory usage, boost multiarray, 8000, 1536004096
+Access after resize time, boost multiarray, 8000, 14.8234
+Access after resize Virtual memory usage, boost multiarray, 8000, 0
+Access after resize Physical memory usage, boost multiarray, 8000, 0
+Creation time, boost multiarray, 8000, 2.67115
+Creation Virtual memory usage, boost multiarray, 8000, 513007616
+Creation Physical memory usage, boost multiarray, 8000, 512012288
+Access time, boost multiarray, 8000, 3.7064
+Access Virtual memory usage, boost multiarray, 8000, 0
+Access Physical memory usage, boost multiarray, 8000, 0
+Resize time, boost multiarray, 8000, 13.0926
+Resize Virtual memory usage, boost multiarray, 8000, 1539014656
+Resize Physical memory usage, boost multiarray, 8000, 1536004096
+Access after resize time, boost multiarray, 8000, 14.8599
+Access after resize Virtual memory usage, boost multiarray, 8000, 0
+Access after resize Physical memory usage, boost multiarray, 8000, 0
+Creation time, boost multiarray, 8000, 2.66629
+Creation Virtual memory usage, boost multiarray, 8000, 513011712
+Creation Physical memory usage, boost multiarray, 8000, 512012288
+Access time, boost multiarray, 8000, 3.7135
+Access Virtual memory usage, boost multiarray, 8000, 0
+Access Physical memory usage, boost multiarray, 8000, 0
+Resize time, boost multiarray, 8000, 13.1059
+Resize Virtual memory usage, boost multiarray, 8000, 1539006464
+Resize Physical memory usage, boost multiarray, 8000, 1536004096
+Access after resize time, boost multiarray, 8000, 14.7959
+Access after resize Virtual memory usage, boost multiarray, 8000, 0
+Access after resize Physical memory usage, boost multiarray, 8000, 0
+Creation time, boost multiarray, 9000, 3.37433
+Creation Virtual memory usage, boost multiarray, 9000, 649277440
+Creation Physical memory usage, boost multiarray, 9000, 648011776
+Access time, boost multiarray, 9000, 4.71236
+Access Virtual memory usage, boost multiarray, 9000, 0
+Access Physical memory usage, boost multiarray, 9000, 0
+Resize time, boost multiarray, 9000, 16.5582
+Resize Virtual memory usage, boost multiarray, 9000, 1947799552
+Resize Physical memory usage, boost multiarray, 9000, 1943998464
+Access after resize time, boost multiarray, 9000, 18.7965
+Access after resize Virtual memory usage, boost multiarray, 9000, 0
+Access after resize Physical memory usage, boost multiarray, 9000, 0
+Creation time, boost multiarray, 9000, 3.37951
+Creation Virtual memory usage, boost multiarray, 9000, 649277440
+Creation Physical memory usage, boost multiarray, 9000, 648011776
+Access time, boost multiarray, 9000, 4.69009
+Access Virtual memory usage, boost multiarray, 9000, 0
+Access Physical memory usage, boost multiarray, 9000, 0
+Resize time, boost multiarray, 9000, 16.5651
+Resize Virtual memory usage, boost multiarray, 9000, 1947799552
+Resize Physical memory usage, boost multiarray, 9000, 1943998464
+Access after resize time, boost multiarray, 9000, 18.7449
+Access after resize Virtual memory usage, boost multiarray, 9000, 0
+Access after resize Physical memory usage, boost multiarray, 9000, 0
+Creation time, boost multiarray, 9000, 3.38697
+Creation Virtual memory usage, boost multiarray, 9000, 649273344
+Creation Physical memory usage, boost multiarray, 9000, 648011776
+Access time, boost multiarray, 9000, 4.68855
+Access Virtual memory usage, boost multiarray, 9000, 0
+Access Physical memory usage, boost multiarray, 9000, 0
+Resize time, boost multiarray, 9000, 16.5736
+Resize Virtual memory usage, boost multiarray, 9000, 1947807744
+Resize Physical memory usage, boost multiarray, 9000, 1943998464
+Access after resize time, boost multiarray, 9000, 18.7913
+Access after resize Virtual memory usage, boost multiarray, 9000, 0
+Access after resize Physical memory usage, boost multiarray, 9000, 0
+Creation time, boost multiarray, 9000, 3.36796
+Creation Virtual memory usage, boost multiarray, 9000, 649273344
+Creation Physical memory usage, boost multiarray, 9000, 648011776
+Access time, boost multiarray, 9000, 4.70732
+Access Virtual memory usage, boost multiarray, 9000, 0
+Access Physical memory usage, boost multiarray, 9000, 0
+Resize time, boost multiarray, 9000, 16.5322
+Resize Virtual memory usage, boost multiarray, 9000, 1947807744
+Resize Physical memory usage, boost multiarray, 9000, 1943998464
+Access after resize time, boost multiarray, 9000, 18.768
+Access after resize Virtual memory usage, boost multiarray, 9000, 0
+Access after resize Physical memory usage, boost multiarray, 9000, 0
+Creation time, boost multiarray, 9000, 3.37967
+Creation Virtual memory usage, boost multiarray, 9000, 649269248
+Creation Physical memory usage, boost multiarray, 9000, 648011776
+Access time, boost multiarray, 9000, 4.68754
+Access Virtual memory usage, boost multiarray, 9000, 0
+Access Physical memory usage, boost multiarray, 9000, 0
+Resize time, boost multiarray, 9000, 16.5858
+Resize Virtual memory usage, boost multiarray, 9000, 1947811840
+Resize Physical memory usage, boost multiarray, 9000, 1943998464
+Access after resize time, boost multiarray, 9000, 18.7819
+Access after resize Virtual memory usage, boost multiarray, 9000, 0
+Access after resize Physical memory usage, boost multiarray, 9000, 0
+Creation time, boost multiarray, 10000, 4.17623
+Creation Virtual memory usage, boost multiarray, 10000, 801570816
+Creation Physical memory usage, boost multiarray, 10000, 800010240
+Access time, boost multiarray, 10000, 5.79749
+Access Virtual memory usage, boost multiarray, 10000, 0
+Access Physical memory usage, boost multiarray, 10000, 0
+Resize time, boost multiarray, 10000, 20.4535
+Resize Virtual memory usage, boost multiarray, 10000, 2404696064
+Resize Physical memory usage, boost multiarray, 10000, 2400002048
+Access after resize time, boost multiarray, 10000, 23.1843
+Access after resize Virtual memory usage, boost multiarray, 10000, 0
+Access after resize Physical memory usage, boost multiarray, 10000, 0
+Creation time, boost multiarray, 10000, 4.15907
+Creation Virtual memory usage, boost multiarray, 10000, 801570816
+Creation Physical memory usage, boost multiarray, 10000, 800010240
+Access time, boost multiarray, 10000, 5.79216
+Access Virtual memory usage, boost multiarray, 10000, 0
+Access Physical memory usage, boost multiarray, 10000, 0
+Resize time, boost multiarray, 10000, 20.466
+Resize Virtual memory usage, boost multiarray, 10000, 2404696064
+Resize Physical memory usage, boost multiarray, 10000, 2400002048
+Access after resize time, boost multiarray, 10000, 23.2784
+Access after resize Virtual memory usage, boost multiarray, 10000, 0
+Access after resize Physical memory usage, boost multiarray, 10000, 0
+Creation time, boost multiarray, 10000, 4.16781
+Creation Virtual memory usage, boost multiarray, 10000, 801570816
+Creation Physical memory usage, boost multiarray, 10000, 800010240
+Access time, boost multiarray, 10000, 5.77116
+Access Virtual memory usage, boost multiarray, 10000, 0
+Access Physical memory usage, boost multiarray, 10000, 0
+Resize time, boost multiarray, 10000, 20.4758
+Resize Virtual memory usage, boost multiarray, 10000, 2404696064
+Resize Physical memory usage, boost multiarray, 10000, 2400002048
+Access after resize time, boost multiarray, 10000, 23.2321
+Access after resize Virtual memory usage, boost multiarray, 10000, 0
+Access after resize Physical memory usage, boost multiarray, 10000, 0
+Creation time, boost multiarray, 10000, 4.17765
+Creation Virtual memory usage, boost multiarray, 10000, 801570816
+Creation Physical memory usage, boost multiarray, 10000, 800010240
+Access time, boost multiarray, 10000, 5.79626
+Access Virtual memory usage, boost multiarray, 10000, 0
+Access Physical memory usage, boost multiarray, 10000, 0
+Resize time, boost multiarray, 10000, 20.429
+Resize Virtual memory usage, boost multiarray, 10000, 2404700160
+Resize Physical memory usage, boost multiarray, 10000, 2400006144
+Access after resize time, boost multiarray, 10000, 23.2008
+Access after resize Virtual memory usage, boost multiarray, 10000, 0
+Access after resize Physical memory usage, boost multiarray, 10000, 0
+Creation time, boost multiarray, 10000, 4.20656
+Creation Virtual memory usage, boost multiarray, 10000, 801570816
+Creation Physical memory usage, boost multiarray, 10000, 800010240
+Access time, boost multiarray, 10000, 5.81042
+Access Virtual memory usage, boost multiarray, 10000, 0
+Access Physical memory usage, boost multiarray, 10000, 0
+Resize time, boost multiarray, 10000, 20.4625
+Resize Virtual memory usage, boost multiarray, 10000, 2404700160
+Resize Physical memory usage, boost multiarray, 10000, 2400002048
+Access after resize time, boost multiarray, 10000, 23.1953
+Access after resize Virtual memory usage, boost multiarray, 10000, 0
+Access after resize Physical memory usage, boost multiarray, 10000, 0
+Creation time, armadillo, 1000, 0.0062521
+Creation Virtual memory usage, armadillo, 1000, 8019968
+Creation Physical memory usage, armadillo, 1000, 8007680
+Access time, armadillo, 1000, 0.0106434
+Access Virtual memory usage, armadillo, 1000, 0
+Access Physical memory usage, armadillo, 1000, 0
+Resize time, armadillo, 1000, 0.0345378
+Resize Virtual memory usage, armadillo, 1000, 24047616
+Resize Physical memory usage, armadillo, 1000, 24006656
+Access after resize time, armadillo, 1000, 0.0688796
+Access after resize Virtual memory usage, armadillo, 1000, 0
+Access after resize Physical memory usage, armadillo, 1000, 0
+Creation time, armadillo, 1000, 0.0171528
+Creation Virtual memory usage, armadillo, 1000, 8015872
+Creation Physical memory usage, armadillo, 1000, 8007680
+Access time, armadillo, 1000, 0.0469411
+Access Virtual memory usage, armadillo, 1000, 0
+Access Physical memory usage, armadillo, 1000, 0
+Resize time, armadillo, 1000, 0.0359144
+Resize Virtual memory usage, armadillo, 1000, 24055808
+Resize Physical memory usage, armadillo, 1000, 24006656
+Access after resize time, armadillo, 1000, 0.0673438
+Access after resize Virtual memory usage, armadillo, 1000, 0
+Access after resize Physical memory usage, armadillo, 1000, 0
+Creation time, armadillo, 1000, 0.0064413
+Creation Virtual memory usage, armadillo, 1000, 8019968
+Creation Physical memory usage, armadillo, 1000, 8007680
+Access time, armadillo, 1000, 0.0120191
+Access Virtual memory usage, armadillo, 1000, 0
+Access Physical memory usage, armadillo, 1000, 0
+Resize time, armadillo, 1000, 0.0342006
+Resize Virtual memory usage, armadillo, 1000, 24047616
+Resize Physical memory usage, armadillo, 1000, 24006656
+Access after resize time, armadillo, 1000, 0.0675547
+Access after resize Virtual memory usage, armadillo, 1000, 0
+Access after resize Physical memory usage, armadillo, 1000, 0
+Creation time, armadillo, 1000, 0.0062678
+Creation Virtual memory usage, armadillo, 1000, 8015872
+Creation Physical memory usage, armadillo, 1000, 8007680
+Access time, armadillo, 1000, 0.0124908
+Access Virtual memory usage, armadillo, 1000, 0
+Access Physical memory usage, armadillo, 1000, 0
+Resize time, armadillo, 1000, 0.0352302
+Resize Virtual memory usage, armadillo, 1000, 24055808
+Resize Physical memory usage, armadillo, 1000, 24006656
+Access after resize time, armadillo, 1000, 0.0675857
+Access after resize Virtual memory usage, armadillo, 1000, 0
+Access after resize Physical memory usage, armadillo, 1000, 0
+Creation time, armadillo, 1000, 0.006694
+Creation Virtual memory usage, armadillo, 1000, 8019968
+Creation Physical memory usage, armadillo, 1000, 8007680
+Access time, armadillo, 1000, 0.0131507
+Access Virtual memory usage, armadillo, 1000, 0
+Access Physical memory usage, armadillo, 1000, 0
+Resize time, armadillo, 1000, 0.035679
+Resize Virtual memory usage, armadillo, 1000, 24047616
+Resize Physical memory usage, armadillo, 1000, 24006656
+Access after resize time, armadillo, 1000, 0.0676192
+Access after resize Virtual memory usage, armadillo, 1000, 0
+Access after resize Physical memory usage, armadillo, 1000, 0
+Creation time, armadillo, 2000, 0.0335675
+Creation Virtual memory usage, armadillo, 2000, 32063488
+Creation Physical memory usage, armadillo, 2000, 32006144
+Access time, armadillo, 2000, 0.0671268
+Access Virtual memory usage, armadillo, 2000, 0
+Access Physical memory usage, armadillo, 2000, 0
+Resize time, armadillo, 2000, 0.157354
+Resize Virtual memory usage, armadillo, 2000, 96198656
+Resize Physical memory usage, armadillo, 2000, 96010240
+Access after resize time, armadillo, 2000, 0.318335
+Access after resize Virtual memory usage, armadillo, 2000, 0
+Access after resize Physical memory usage, armadillo, 2000, 0
+Creation time, armadillo, 2000, 0.0331139
+Creation Virtual memory usage, armadillo, 2000, 32067584
+Creation Physical memory usage, armadillo, 2000, 32006144
+Access time, armadillo, 2000, 0.0666277
+Access Virtual memory usage, armadillo, 2000, 0
+Access Physical memory usage, armadillo, 2000, 0
+Resize time, armadillo, 2000, 0.157439
+Resize Virtual memory usage, armadillo, 2000, 96190464
+Resize Physical memory usage, armadillo, 2000, 96010240
+Access after resize time, armadillo, 2000, 0.320996
+Access after resize Virtual memory usage, armadillo, 2000, 0
+Access after resize Physical memory usage, armadillo, 2000, 0
+Creation time, armadillo, 2000, 0.034198
+Creation Virtual memory usage, armadillo, 2000, 32067584
+Creation Physical memory usage, armadillo, 2000, 32006144
+Access time, armadillo, 2000, 0.0705317
+Access Virtual memory usage, armadillo, 2000, 0
+Access Physical memory usage, armadillo, 2000, 0
+Resize time, armadillo, 2000, 0.168698
+Resize Virtual memory usage, armadillo, 2000, 96190464
+Resize Physical memory usage, armadillo, 2000, 96010240
+Access after resize time, armadillo, 2000, 0.32414
+Access after resize Virtual memory usage, armadillo, 2000, 0
+Access after resize Physical memory usage, armadillo, 2000, 0
+Creation time, armadillo, 2000, 0.0355164
+Creation Virtual memory usage, armadillo, 2000, 32067584
+Creation Physical memory usage, armadillo, 2000, 32006144
+Access time, armadillo, 2000, 0.0667509
+Access Virtual memory usage, armadillo, 2000, 0
+Access Physical memory usage, armadillo, 2000, 0
+Resize time, armadillo, 2000, 0.154252
+Resize Virtual memory usage, armadillo, 2000, 96190464
+Resize Physical memory usage, armadillo, 2000, 96010240
+Access after resize time, armadillo, 2000, 0.32517
+Access after resize Virtual memory usage, armadillo, 2000, 0
+Access after resize Physical memory usage, armadillo, 2000, 0
+Creation time, armadillo, 2000, 0.0331267
+Creation Virtual memory usage, armadillo, 2000, 32063488
+Creation Physical memory usage, armadillo, 2000, 32006144
+Access time, armadillo, 2000, 0.0670383
+Access Virtual memory usage, armadillo, 2000, 0
+Access Physical memory usage, armadillo, 2000, 0
+Resize time, armadillo, 2000, 0.154817
+Resize Virtual memory usage, armadillo, 2000, 96194560
+Resize Physical memory usage, armadillo, 2000, 96010240
+Access after resize time, armadillo, 2000, 0.328213
+Access after resize Virtual memory usage, armadillo, 2000, 0
+Access after resize Physical memory usage, armadillo, 2000, 0
+Creation time, armadillo, 3000, 0.0807123
+Creation Virtual memory usage, armadillo, 3000, 72146944
+Creation Physical memory usage, armadillo, 3000, 72007680
+Access time, armadillo, 3000, 0.183593
+Access Virtual memory usage, armadillo, 3000, 0
+Access Physical memory usage, armadillo, 3000, 0
+Resize time, armadillo, 3000, 0.363265
+Resize Virtual memory usage, armadillo, 3000, 216424448
+Resize Physical memory usage, armadillo, 3000, 216006656
+Access after resize time, armadillo, 3000, 0.730071
+Access after resize Virtual memory usage, armadillo, 3000, 0
+Access after resize Physical memory usage, armadillo, 3000, 0
+Creation time, armadillo, 3000, 0.0852435
+Creation Virtual memory usage, armadillo, 3000, 72146944
+Creation Physical memory usage, armadillo, 3000, 72007680
+Access time, armadillo, 3000, 0.181674
+Access Virtual memory usage, armadillo, 3000, 0
+Access Physical memory usage, armadillo, 3000, 0
+Resize time, armadillo, 3000, 0.362087
+Resize Virtual memory usage, armadillo, 3000, 216420352
+Resize Physical memory usage, armadillo, 3000, 216006656
+Access after resize time, armadillo, 3000, 0.736902
+Access after resize Virtual memory usage, armadillo, 3000, 0
+Access after resize Physical memory usage, armadillo, 3000, 0
+Creation time, armadillo, 3000, 0.107494
+Creation Virtual memory usage, armadillo, 3000, 72142848
+Creation Physical memory usage, armadillo, 3000, 72007680
+Access time, armadillo, 3000, 0.183242
+Access Virtual memory usage, armadillo, 3000, 0
+Access Physical memory usage, armadillo, 3000, 0
+Resize time, armadillo, 3000, 0.371983
+Resize Virtual memory usage, armadillo, 3000, 216428544
+Resize Physical memory usage, armadillo, 3000, 216006656
+Access after resize time, armadillo, 3000, 0.737393
+Access after resize Virtual memory usage, armadillo, 3000, 0
+Access after resize Physical memory usage, armadillo, 3000, 0
+Creation time, armadillo, 3000, 0.0821917
+Creation Virtual memory usage, armadillo, 3000, 72146944
+Creation Physical memory usage, armadillo, 3000, 72007680
+Access time, armadillo, 3000, 0.185114
+Access Virtual memory usage, armadillo, 3000, 0
+Access Physical memory usage, armadillo, 3000, 0
+Resize time, armadillo, 3000, 0.354436
+Resize Virtual memory usage, armadillo, 3000, 216420352
+Resize Physical memory usage, armadillo, 3000, 216006656
+Access after resize time, armadillo, 3000, 0.743749
+Access after resize Virtual memory usage, armadillo, 3000, 0
+Access after resize Physical memory usage, armadillo, 3000, 0
+Creation time, armadillo, 3000, 0.0809553
+Creation Virtual memory usage, armadillo, 3000, 72142848
+Creation Physical memory usage, armadillo, 3000, 72007680
+Access time, armadillo, 3000, 0.180217
+Access Virtual memory usage, armadillo, 3000, 0
+Access Physical memory usage, armadillo, 3000, 0
+Resize time, armadillo, 3000, 0.34556
+Resize Virtual memory usage, armadillo, 3000, 216428544
+Resize Physical memory usage, armadillo, 3000, 216006656
+Access after resize time, armadillo, 3000, 0.743051
+Access after resize Virtual memory usage, armadillo, 3000, 0
+Access after resize Physical memory usage, armadillo, 3000, 0
+Creation time, armadillo, 4000, 0.145552
+Creation Virtual memory usage, armadillo, 4000, 128253952
+Creation Physical memory usage, armadillo, 4000, 128008192
+Access time, armadillo, 4000, 0.328831
+Access Virtual memory usage, armadillo, 4000, 0
+Access Physical memory usage, armadillo, 4000, 0
+Resize time, armadillo, 4000, 0.677989
+Resize Virtual memory usage, armadillo, 4000, 384753664
+Resize Physical memory usage, armadillo, 4000, 384008192
+Access after resize time, armadillo, 4000, 1.48122
+Access after resize Virtual memory usage, armadillo, 4000, 0
+Access after resize Physical memory usage, armadillo, 4000, 0
+Creation time, armadillo, 4000, 0.147353
+Creation Virtual memory usage, armadillo, 4000, 128253952
+Creation Physical memory usage, armadillo, 4000, 128008192
+Access time, armadillo, 4000, 0.319614
+Access Virtual memory usage, armadillo, 4000, 0
+Access Physical memory usage, armadillo, 4000, 0
+Resize time, armadillo, 4000, 0.680644
+Resize Virtual memory usage, armadillo, 4000, 384753664
+Resize Physical memory usage, armadillo, 4000, 384008192
+Access after resize time, armadillo, 4000, 1.47968
+Access after resize Virtual memory usage, armadillo, 4000, 0
+Access after resize Physical memory usage, armadillo, 4000, 0
+Creation time, armadillo, 4000, 0.156225
+Creation Virtual memory usage, armadillo, 4000, 128253952
+Creation Physical memory usage, armadillo, 4000, 128008192
+Access time, armadillo, 4000, 0.317728
+Access Virtual memory usage, armadillo, 4000, 0
+Access Physical memory usage, armadillo, 4000, 0
+Resize time, armadillo, 4000, 0.685852
+Resize Virtual memory usage, armadillo, 4000, 384757760
+Resize Physical memory usage, armadillo, 4000, 384008192
+Access after resize time, armadillo, 4000, 1.48055
+Access after resize Virtual memory usage, armadillo, 4000, 0
+Access after resize Physical memory usage, armadillo, 4000, 0
+Creation time, armadillo, 4000, 0.147452
+Creation Virtual memory usage, armadillo, 4000, 128258048
+Creation Physical memory usage, armadillo, 4000, 128008192
+Access time, armadillo, 4000, 0.330618
+Access Virtual memory usage, armadillo, 4000, 0
+Access Physical memory usage, armadillo, 4000, 0
+Resize time, armadillo, 4000, 0.682678
+Resize Virtual memory usage, armadillo, 4000, 384753664
+Resize Physical memory usage, armadillo, 4000, 384008192
+Access after resize time, armadillo, 4000, 1.51273
+Access after resize Virtual memory usage, armadillo, 4000, 0
+Access after resize Physical memory usage, armadillo, 4000, 0
+Creation time, armadillo, 4000, 0.15089
+Creation Virtual memory usage, armadillo, 4000, 128253952
+Creation Physical memory usage, armadillo, 4000, 128008192
+Access time, armadillo, 4000, 0.316181
+Access Virtual memory usage, armadillo, 4000, 0
+Access Physical memory usage, armadillo, 4000, 0
+Resize time, armadillo, 4000, 0.686713
+Resize Virtual memory usage, armadillo, 4000, 384761856
+Resize Physical memory usage, armadillo, 4000, 384008192
+Access after resize time, armadillo, 4000, 1.49568
+Access after resize Virtual memory usage, armadillo, 4000, 0
+Access after resize Physical memory usage, armadillo, 4000, 0
+Creation time, armadillo, 5000, 0.23867
+Creation Virtual memory usage, armadillo, 5000, 200396800
+Creation Physical memory usage, armadillo, 5000, 200007680
+Access time, armadillo, 5000, 0.526816
+Access Virtual memory usage, armadillo, 5000, 0
+Access Physical memory usage, armadillo, 5000, 0
+Resize time, armadillo, 5000, 1.17226
+Resize Virtual memory usage, armadillo, 5000, 601174016
+Resize Physical memory usage, armadillo, 5000, 600006656
+Access after resize time, armadillo, 5000, 2.38159
+Access after resize Virtual memory usage, armadillo, 5000, 0
+Access after resize Physical memory usage, armadillo, 5000, 0
+Creation time, armadillo, 5000, 0.234085
+Creation Virtual memory usage, armadillo, 5000, 200392704
+Creation Physical memory usage, armadillo, 5000, 200007680
+Access time, armadillo, 5000, 0.538802
+Access Virtual memory usage, armadillo, 5000, 0
+Access Physical memory usage, armadillo, 5000, 0
+Resize time, armadillo, 5000, 1.18206
+Resize Virtual memory usage, armadillo, 5000, 601178112
+Resize Physical memory usage, armadillo, 5000, 600006656
+Access after resize time, armadillo, 5000, 2.37974
+Access after resize Virtual memory usage, armadillo, 5000, 0
+Access after resize Physical memory usage, armadillo, 5000, 0
+Creation time, armadillo, 5000, 0.23524
+Creation Virtual memory usage, armadillo, 5000, 200396800
+Creation Physical memory usage, armadillo, 5000, 200007680
+Access time, armadillo, 5000, 0.543608
+Access Virtual memory usage, armadillo, 5000, 0
+Access Physical memory usage, armadillo, 5000, 0
+Resize time, armadillo, 5000, 1.1746
+Resize Virtual memory usage, armadillo, 5000, 601174016
+Resize Physical memory usage, armadillo, 5000, 600006656
+Access after resize time, armadillo, 5000, 2.37772
+Access after resize Virtual memory usage, armadillo, 5000, 0
+Access after resize Physical memory usage, armadillo, 5000, 0
+Creation time, armadillo, 5000, 0.233148
+Creation Virtual memory usage, armadillo, 5000, 200396800
+Creation Physical memory usage, armadillo, 5000, 200007680
+Access time, armadillo, 5000, 0.530333
+Access Virtual memory usage, armadillo, 5000, 0
+Access Physical memory usage, armadillo, 5000, 0
+Resize time, armadillo, 5000, 1.19301
+Resize Virtual memory usage, armadillo, 5000, 601174016
+Resize Physical memory usage, armadillo, 5000, 600006656
+Access after resize time, armadillo, 5000, 2.37502
+Access after resize Virtual memory usage, armadillo, 5000, 0
+Access after resize Physical memory usage, armadillo, 5000, 0
+Creation time, armadillo, 5000, 0.232838
+Creation Virtual memory usage, armadillo, 5000, 200400896
+Creation Physical memory usage, armadillo, 5000, 200007680
+Access time, armadillo, 5000, 0.546346
+Access Virtual memory usage, armadillo, 5000, 0
+Access Physical memory usage, armadillo, 5000, 0
+Resize time, armadillo, 5000, 1.17708
+Resize Virtual memory usage, armadillo, 5000, 601169920
+Resize Physical memory usage, armadillo, 5000, 600006656
+Access after resize time, armadillo, 5000, 2.39043
+Access after resize Virtual memory usage, armadillo, 5000, 0
+Access after resize Physical memory usage, armadillo, 5000, 0
+Creation time, armadillo, 6000, 0.346082
+Creation Virtual memory usage, armadillo, 6000, 288571392
+Creation Physical memory usage, armadillo, 6000, 288006144
+Access time, armadillo, 6000, 0.73857
+Access Virtual memory usage, armadillo, 6000, 0
+Access Physical memory usage, armadillo, 6000, 0
+Resize time, armadillo, 6000, 1.77377
+Resize Virtual memory usage, armadillo, 6000, 865689600
+Resize Physical memory usage, armadillo, 6000, 864010240
+Access after resize time, armadillo, 6000, 3.91272
+Access after resize Virtual memory usage, armadillo, 6000, 0
+Access after resize Physical memory usage, armadillo, 6000, 0
+Creation time, armadillo, 6000, 0.355182
+Creation Virtual memory usage, armadillo, 6000, 288571392
+Creation Physical memory usage, armadillo, 6000, 288006144
+Access time, armadillo, 6000, 0.766648
+Access Virtual memory usage, armadillo, 6000, 0
+Access Physical memory usage, armadillo, 6000, 0
+Resize time, armadillo, 6000, 1.79016
+Resize Virtual memory usage, armadillo, 6000, 865701888
+Resize Physical memory usage, armadillo, 6000, 864014336
+Access after resize time, armadillo, 6000, 3.84311
+Access after resize Virtual memory usage, armadillo, 6000, 0
+Access after resize Physical memory usage, armadillo, 6000, 0
+Creation time, armadillo, 6000, 0.340779
+Creation Virtual memory usage, armadillo, 6000, 288563200
+Creation Physical memory usage, armadillo, 6000, 288006144
+Access time, armadillo, 6000, 0.759259
+Access Virtual memory usage, armadillo, 6000, 0
+Access Physical memory usage, armadillo, 6000, 0
+Resize time, armadillo, 6000, 1.77164
+Resize Virtual memory usage, armadillo, 6000, 865697792
+Resize Physical memory usage, armadillo, 6000, 864010240
+Access after resize time, armadillo, 6000, 3.81526
+Access after resize Virtual memory usage, armadillo, 6000, 0
+Access after resize Physical memory usage, armadillo, 6000, 0
+Creation time, armadillo, 6000, 0.377293
+Creation Virtual memory usage, armadillo, 6000, 288571392
+Creation Physical memory usage, armadillo, 6000, 288006144
+Access time, armadillo, 6000, 0.761448
+Access Virtual memory usage, armadillo, 6000, 0
+Access Physical memory usage, armadillo, 6000, 0
+Resize time, armadillo, 6000, 1.78263
+Resize Virtual memory usage, armadillo, 6000, 865689600
+Resize Physical memory usage, armadillo, 6000, 864010240
+Access after resize time, armadillo, 6000, 3.89009
+Access after resize Virtual memory usage, armadillo, 6000, 0
+Access after resize Physical memory usage, armadillo, 6000, 0
+Creation time, armadillo, 6000, 0.341151
+Creation Virtual memory usage, armadillo, 6000, 288567296
+Creation Physical memory usage, armadillo, 6000, 288006144
+Access time, armadillo, 6000, 0.756654
+Access Virtual memory usage, armadillo, 6000, 0
+Access Physical memory usage, armadillo, 6000, 0
+Resize time, armadillo, 6000, 1.79295
+Resize Virtual memory usage, armadillo, 6000, 865693696
+Resize Physical memory usage, armadillo, 6000, 864010240
+Access after resize time, armadillo, 6000, 3.90216
+Access after resize Virtual memory usage, armadillo, 6000, 0
+Access after resize Physical memory usage, armadillo, 6000, 0
+Creation time, armadillo, 7000, 0.495326
+Creation Virtual memory usage, armadillo, 7000, 392769536
+Creation Physical memory usage, armadillo, 7000, 392007680
+Access time, armadillo, 7000, 1.07331
+Access Virtual memory usage, armadillo, 7000, 0
+Access Physical memory usage, armadillo, 7000, 0
+Resize time, armadillo, 7000, 2.45947
+Resize Virtual memory usage, armadillo, 7000, 1178300416
+Resize Physical memory usage, armadillo, 7000, 1176006656
+Access after resize time, armadillo, 7000, 5.09486
+Access after resize Virtual memory usage, armadillo, 7000, 0
+Access after resize Physical memory usage, armadillo, 7000, 0
+Creation time, armadillo, 7000, 0.461343
+Creation Virtual memory usage, armadillo, 7000, 392773632
+Creation Physical memory usage, armadillo, 7000, 392007680
+Access time, armadillo, 7000, 1.08738
+Access Virtual memory usage, armadillo, 7000, 0
+Access Physical memory usage, armadillo, 7000, 0
+Resize time, armadillo, 7000, 2.44209
+Resize Virtual memory usage, armadillo, 7000, 1178300416
+Resize Physical memory usage, armadillo, 7000, 1176010752
+Access after resize time, armadillo, 7000, 5.09036
+Access after resize Virtual memory usage, armadillo, 7000, 0
+Access after resize Physical memory usage, armadillo, 7000, 0
+Creation time, armadillo, 7000, 0.46289
+Creation Virtual memory usage, armadillo, 7000, 392765440
+Creation Physical memory usage, armadillo, 7000, 392007680
+Access time, armadillo, 7000, 1.09517
+Access Virtual memory usage, armadillo, 7000, 0
+Access Physical memory usage, armadillo, 7000, 0
+Resize time, armadillo, 7000, 2.47121
+Resize Virtual memory usage, armadillo, 7000, 1178312704
+Resize Physical memory usage, armadillo, 7000, 1176010752
+Access after resize time, armadillo, 7000, 5.1071
+Access after resize Virtual memory usage, armadillo, 7000, 0
+Access after resize Physical memory usage, armadillo, 7000, 0
+Creation time, armadillo, 7000, 0.464086
+Creation Virtual memory usage, armadillo, 7000, 392769536
+Creation Physical memory usage, armadillo, 7000, 392007680
+Access time, armadillo, 7000, 1.09944
+Access Virtual memory usage, armadillo, 7000, 0
+Access Physical memory usage, armadillo, 7000, 0
+Resize time, armadillo, 7000, 2.45408
+Resize Virtual memory usage, armadillo, 7000, 1178312704
+Resize Physical memory usage, armadillo, 7000, 1176010752
+Access after resize time, armadillo, 7000, 5.11686
+Access after resize Virtual memory usage, armadillo, 7000, 0
+Access after resize Physical memory usage, armadillo, 7000, 0
+Creation time, armadillo, 7000, 0.483931
+Creation Virtual memory usage, armadillo, 7000, 392769536
+Creation Physical memory usage, armadillo, 7000, 392007680
+Access time, armadillo, 7000, 1.06822
+Access Virtual memory usage, armadillo, 7000, 0
+Access Physical memory usage, armadillo, 7000, 0
+Resize time, armadillo, 7000, 2.43878
+Resize Virtual memory usage, armadillo, 7000, 1178312704
+Resize Physical memory usage, armadillo, 7000, 1176010752
+Access after resize time, armadillo, 7000, 5.06658
+Access after resize Virtual memory usage, armadillo, 7000, 0
+Access after resize Physical memory usage, armadillo, 7000, 0
+Creation time, armadillo, 8000, 0.705952
+Creation Virtual memory usage, armadillo, 8000, 513003520
+Creation Physical memory usage, armadillo, 8000, 512008192
+Access time, armadillo, 8000, 1.55038
+Access Virtual memory usage, armadillo, 8000, 0
+Access Physical memory usage, armadillo, 8000, 0
+Resize time, armadillo, 8000, 3.5374
+Resize Virtual memory usage, armadillo, 8000, 1539014656
+Resize Physical memory usage, armadillo, 8000, 1536012288
+Access after resize time, armadillo, 8000, 10.9901
+Access after resize Virtual memory usage, armadillo, 8000, 0
+Access after resize Physical memory usage, armadillo, 8000, 0
+Creation time, armadillo, 8000, 0.701691
+Creation Virtual memory usage, armadillo, 8000, 513003520
+Creation Physical memory usage, armadillo, 8000, 512008192
+Access time, armadillo, 8000, 1.54156
+Access Virtual memory usage, armadillo, 8000, 0
+Access Physical memory usage, armadillo, 8000, 0
+Resize time, armadillo, 8000, 3.65874
+Resize Virtual memory usage, armadillo, 8000, 1539014656
+Resize Physical memory usage, armadillo, 8000, 1536012288
+Access after resize time, armadillo, 8000, 10.9409
+Access after resize Virtual memory usage, armadillo, 8000, 0
+Access after resize Physical memory usage, armadillo, 8000, 0
+Creation time, armadillo, 8000, 0.697753
+Creation Virtual memory usage, armadillo, 8000, 513003520
+Creation Physical memory usage, armadillo, 8000, 512008192
+Access time, armadillo, 8000, 1.51166
+Access Virtual memory usage, armadillo, 8000, 0
+Access Physical memory usage, armadillo, 8000, 0
+Resize time, armadillo, 8000, 3.57279
+Resize Virtual memory usage, armadillo, 8000, 1539018752
+Resize Physical memory usage, armadillo, 8000, 1536012288
+Access after resize time, armadillo, 8000, 11.0814
+Access after resize Virtual memory usage, armadillo, 8000, 0
+Access after resize Physical memory usage, armadillo, 8000, 0
+Creation time, armadillo, 8000, 0.686797
+Creation Virtual memory usage, armadillo, 8000, 513011712
+Creation Physical memory usage, armadillo, 8000, 512008192
+Access time, armadillo, 8000, 1.47934
+Access Virtual memory usage, armadillo, 8000, 0
+Access Physical memory usage, armadillo, 8000, 0
+Resize time, armadillo, 8000, 3.55804
+Resize Virtual memory usage, armadillo, 8000, 1539002368
+Resize Physical memory usage, armadillo, 8000, 1536012288
+Access after resize time, armadillo, 8000, 11.1103
+Access after resize Virtual memory usage, armadillo, 8000, 0
+Access after resize Physical memory usage, armadillo, 8000, 0
+Creation time, armadillo, 8000, 0.686853
+Creation Virtual memory usage, armadillo, 8000, 513007616
+Creation Physical memory usage, armadillo, 8000, 512008192
+Access time, armadillo, 8000, 1.48417
+Access Virtual memory usage, armadillo, 8000, 0
+Access Physical memory usage, armadillo, 8000, 0
+Resize time, armadillo, 8000, 3.56465
+Resize Virtual memory usage, armadillo, 8000, 1539010560
+Resize Physical memory usage, armadillo, 8000, 1536012288
+Access after resize time, armadillo, 8000, 11.0511
+Access after resize Virtual memory usage, armadillo, 8000, 0
+Access after resize Physical memory usage, armadillo, 8000, 0
+Creation time, armadillo, 9000, 0.887721
+Creation Virtual memory usage, armadillo, 9000, 649269248
+Creation Physical memory usage, armadillo, 9000, 648007680
+Access time, armadillo, 9000, 1.86867
+Access Virtual memory usage, armadillo, 9000, 0
+Access Physical memory usage, armadillo, 9000, 0
+Resize time, armadillo, 9000, 4.1138
+Resize Virtual memory usage, armadillo, 9000, 1947811840
+Resize Physical memory usage, armadillo, 9000, 1944006656
+Access after resize time, armadillo, 9000, 8.57493
+Access after resize Virtual memory usage, armadillo, 9000, 0
+Access after resize Physical memory usage, armadillo, 9000, 0
+Creation time, armadillo, 9000, 0.900188
+Creation Virtual memory usage, armadillo, 9000, 649273344
+Creation Physical memory usage, armadillo, 9000, 648007680
+Access time, armadillo, 9000, 1.86739
+Access Virtual memory usage, armadillo, 9000, 0
+Access Physical memory usage, armadillo, 9000, 0
+Resize time, armadillo, 9000, 4.09977
+Resize Virtual memory usage, armadillo, 9000, 1947807744
+Resize Physical memory usage, armadillo, 9000, 1944006656
+Access after resize time, armadillo, 9000, 8.63218
+Access after resize Virtual memory usage, armadillo, 9000, 0
+Access after resize Physical memory usage, armadillo, 9000, 0
+Creation time, armadillo, 9000, 0.900699
+Creation Virtual memory usage, armadillo, 9000, 649269248
+Creation Physical memory usage, armadillo, 9000, 648007680
+Access time, armadillo, 9000, 1.87294
+Access Virtual memory usage, armadillo, 9000, 0
+Access Physical memory usage, armadillo, 9000, 0
+Resize time, armadillo, 9000, 4.15135
+Resize Virtual memory usage, armadillo, 9000, 1947811840
+Resize Physical memory usage, armadillo, 9000, 1944006656
+Access after resize time, armadillo, 9000, 8.60123
+Access after resize Virtual memory usage, armadillo, 9000, 0
+Access after resize Physical memory usage, armadillo, 9000, 0
+Creation time, armadillo, 9000, 0.856805
+Creation Virtual memory usage, armadillo, 9000, 649273344
+Creation Physical memory usage, armadillo, 9000, 648007680
+Access time, armadillo, 9000, 1.86899
+Access Virtual memory usage, armadillo, 9000, 0
+Access Physical memory usage, armadillo, 9000, 0
+Resize time, armadillo, 9000, 4.11924
+Resize Virtual memory usage, armadillo, 9000, 1947807744
+Resize Physical memory usage, armadillo, 9000, 1944006656
+Access after resize time, armadillo, 9000, 8.57761
+Access after resize Virtual memory usage, armadillo, 9000, 0
+Access after resize Physical memory usage, armadillo, 9000, 0
+Creation time, armadillo, 9000, 0.895864
+Creation Virtual memory usage, armadillo, 9000, 649277440
+Creation Physical memory usage, armadillo, 9000, 648007680
+Access time, armadillo, 9000, 1.85224
+Access Virtual memory usage, armadillo, 9000, 0
+Access Physical memory usage, armadillo, 9000, 0
+Resize time, armadillo, 9000, 4.11513
+Resize Virtual memory usage, armadillo, 9000, 1947799552
+Resize Physical memory usage, armadillo, 9000, 1944006656
+Access after resize time, armadillo, 9000, 8.58278
+Access after resize Virtual memory usage, armadillo, 9000, 0
+Access after resize Physical memory usage, armadillo, 9000, 0
+Creation time, armadillo, 10000, 1.18421
+Creation Virtual memory usage, armadillo, 10000, 801566720
+Creation Physical memory usage, armadillo, 10000, 800006144
+Access time, armadillo, 10000, 2.35331
+Access Virtual memory usage, armadillo, 10000, 0
+Access Physical memory usage, armadillo, 10000, 0
+Resize time, armadillo, 10000, 5.25334
+Resize Virtual memory usage, armadillo, 10000, 2404708352
+Resize Physical memory usage, armadillo, 10000, 2400010240
+Access after resize time, armadillo, 10000, 11.9906
+Access after resize Virtual memory usage, armadillo, 10000, 0
+Access after resize Physical memory usage, armadillo, 10000, 0
+Creation time, armadillo, 10000, 1.15604
+Creation Virtual memory usage, armadillo, 10000, 801566720
+Creation Physical memory usage, armadillo, 10000, 800006144
+Access time, armadillo, 10000, 2.3675
+Access Virtual memory usage, armadillo, 10000, 0
+Access Physical memory usage, armadillo, 10000, 0
+Resize time, armadillo, 10000, 5.19014
+Resize Virtual memory usage, armadillo, 10000, 2404708352
+Resize Physical memory usage, armadillo, 10000, 2400010240
+Access after resize time, armadillo, 10000, 12.0363
+Access after resize Virtual memory usage, armadillo, 10000, 0
+Access after resize Physical memory usage, armadillo, 10000, 0
+Creation time, armadillo, 10000, 1.20182
+Creation Virtual memory usage, armadillo, 10000, 801566720
+Creation Physical memory usage, armadillo, 10000, 800006144
+Access time, armadillo, 10000, 2.34808
+Access Virtual memory usage, armadillo, 10000, 0
+Access Physical memory usage, armadillo, 10000, 0
+Resize time, armadillo, 10000, 5.19287
+Resize Virtual memory usage, armadillo, 10000, 2404704256
+Resize Physical memory usage, armadillo, 10000, 2400010240
+Access after resize time, armadillo, 10000, 12.0378
+Access after resize Virtual memory usage, armadillo, 10000, 0
+Access after resize Physical memory usage, armadillo, 10000, 0
+Creation time, armadillo, 10000, 1.1891
+Creation Virtual memory usage, armadillo, 10000, 801570816
+Creation Physical memory usage, armadillo, 10000, 800006144
+Access time, armadillo, 10000, 2.41157
+Access Virtual memory usage, armadillo, 10000, 0
+Access Physical memory usage, armadillo, 10000, 0
+Resize time, armadillo, 10000, 5.16537
+Resize Virtual memory usage, armadillo, 10000, 2404696064
+Resize Physical memory usage, armadillo, 10000, 2400010240
+Access after resize time, armadillo, 10000, 12.0174
+Access after resize Virtual memory usage, armadillo, 10000, 0
+Access after resize Physical memory usage, armadillo, 10000, 0
+Creation time, armadillo, 10000, 1.18589
+Creation Virtual memory usage, armadillo, 10000, 801570816
+Creation Physical memory usage, armadillo, 10000, 800006144
+Access time, armadillo, 10000, 2.35807
+Access Virtual memory usage, armadillo, 10000, 0
+Access Physical memory usage, armadillo, 10000, 0
+Resize time, armadillo, 10000, 5.1495
+Resize Virtual memory usage, armadillo, 10000, 2404704256
+Resize Physical memory usage, armadillo, 10000, 2400010240
+Access after resize time, armadillo, 10000, 11.7941
+Access after resize Virtual memory usage, armadillo, 10000, 0
+Access after resize Physical memory usage, armadillo, 10000, 0
+Creation time, stl, 1000, 0.0060576
+Creation Virtual memory usage, stl, 1000, 8835072
+Creation Physical memory usage, stl, 1000, 8478720
+Access time, stl, 1000, 0.0062977
+Access Virtual memory usage, stl, 1000, 0
+Access Physical memory usage, stl, 1000, 0
+Resize time, stl, 1000, 0.0229212
+Resize Virtual memory usage, stl, 1000, 25628672
+Resize Physical memory usage, stl, 1000, 24936448
+Access after resize time, stl, 1000, 0.0256887
+Access after resize Virtual memory usage, stl, 1000, 0
+Access after resize Physical memory usage, stl, 1000, 0
+Creation time, stl, 1000, 0.0061335
+Creation Virtual memory usage, stl, 1000, 8839168
+Creation Physical memory usage, stl, 1000, 8482816
+Access time, stl, 1000, 0.0064536
+Access Virtual memory usage, stl, 1000, 0
+Access Physical memory usage, stl, 1000, 0
+Resize time, stl, 1000, 0.0232416
+Resize Virtual memory usage, stl, 1000, 25628672
+Resize Physical memory usage, stl, 1000, 24928256
+Access after resize time, stl, 1000, 0.0260343
+Access after resize Virtual memory usage, stl, 1000, 0
+Access after resize Physical memory usage, stl, 1000, 0
+Creation time, stl, 1000, 0.0069179
+Creation Virtual memory usage, stl, 1000, 8839168
+Creation Physical memory usage, stl, 1000, 8482816
+Access time, stl, 1000, 0.0062634
+Access Virtual memory usage, stl, 1000, 0
+Access Physical memory usage, stl, 1000, 0
+Resize time, stl, 1000, 0.0236761
+Resize Virtual memory usage, stl, 1000, 25628672
+Resize Physical memory usage, stl, 1000, 24928256
+Access after resize time, stl, 1000, 0.0260468
+Access after resize Virtual memory usage, stl, 1000, 0
+Access after resize Physical memory usage, stl, 1000, 0
+Creation time, stl, 1000, 0.0072625
+Creation Virtual memory usage, stl, 1000, 8839168
+Creation Physical memory usage, stl, 1000, 8482816
+Access time, stl, 1000, 0.006258
+Access Virtual memory usage, stl, 1000, 0
+Access Physical memory usage, stl, 1000, 0
+Resize time, stl, 1000, 0.0234606
+Resize Virtual memory usage, stl, 1000, 25632768
+Resize Physical memory usage, stl, 1000, 24928256
+Access after resize time, stl, 1000, 0.0258888
+Access after resize Virtual memory usage, stl, 1000, 0
+Access after resize Physical memory usage, stl, 1000, 0
+Creation time, stl, 1000, 0.0067657
+Creation Virtual memory usage, stl, 1000, 8839168
+Creation Physical memory usage, stl, 1000, 8482816
+Access time, stl, 1000, 0.0064898
+Access Virtual memory usage, stl, 1000, 0
+Access Physical memory usage, stl, 1000, 0
+Resize time, stl, 1000, 0.0229139
+Resize Virtual memory usage, stl, 1000, 25628672
+Resize Physical memory usage, stl, 1000, 24932352
+Access after resize time, stl, 1000, 0.0259435
+Access after resize Virtual memory usage, stl, 1000, 0
+Access after resize Physical memory usage, stl, 1000, 0
+Creation time, stl, 2000, 0.0263222
+Creation Virtual memory usage, stl, 2000, 34451456
+Creation Physical memory usage, stl, 2000, 33398784
+Access time, stl, 2000, 0.0262607
+Access Virtual memory usage, stl, 2000, 0
+Access Physical memory usage, stl, 2000, 0
+Resize time, stl, 2000, 0.0914836
+Resize Virtual memory usage, stl, 2000, 94846976
+Resize Physical memory usage, stl, 2000, 95551488
+Access after resize time, stl, 2000, 0.102529
+Access after resize Virtual memory usage, stl, 2000, 0
+Access after resize Physical memory usage, stl, 2000, 0
+Creation time, stl, 2000, 0.042124
+Creation Virtual memory usage, stl, 2000, 34447360
+Creation Physical memory usage, stl, 2000, 33398784
+Access time, stl, 2000, 0.0271884
+Access Virtual memory usage, stl, 2000, 0
+Access Physical memory usage, stl, 2000, 0
+Resize time, stl, 2000, 0.0919205
+Resize Virtual memory usage, stl, 2000, 94851072
+Resize Physical memory usage, stl, 2000, 95551488
+Access after resize time, stl, 2000, 0.101633
+Access after resize Virtual memory usage, stl, 2000, 0
+Access after resize Physical memory usage, stl, 2000, 0
+Creation time, stl, 2000, 0.0295167
+Creation Virtual memory usage, stl, 2000, 34451456
+Creation Physical memory usage, stl, 2000, 33398784
+Access time, stl, 2000, 0.0273129
+Access Virtual memory usage, stl, 2000, 0
+Access Physical memory usage, stl, 2000, 0
+Resize time, stl, 2000, 0.0919092
+Resize Virtual memory usage, stl, 2000, 94851072
+Resize Physical memory usage, stl, 2000, 95551488
+Access after resize time, stl, 2000, 0.101508
+Access after resize Virtual memory usage, stl, 2000, 0
+Access after resize Physical memory usage, stl, 2000, 0
+Creation time, stl, 2000, 0.0256077
+Creation Virtual memory usage, stl, 2000, 34447360
+Creation Physical memory usage, stl, 2000, 33398784
+Access time, stl, 2000, 0.025584
+Access Virtual memory usage, stl, 2000, 0
+Access Physical memory usage, stl, 2000, 0
+Resize time, stl, 2000, 0.0912028
+Resize Virtual memory usage, stl, 2000, 94851072
+Resize Physical memory usage, stl, 2000, 95551488
+Access after resize time, stl, 2000, 0.103789
+Access after resize Virtual memory usage, stl, 2000, 0
+Access after resize Physical memory usage, stl, 2000, 0
+Creation time, stl, 2000, 0.0260011
+Creation Virtual memory usage, stl, 2000, 34451456
+Creation Physical memory usage, stl, 2000, 33398784
+Access time, stl, 2000, 0.0254497
+Access Virtual memory usage, stl, 2000, 0
+Access Physical memory usage, stl, 2000, 0
+Resize time, stl, 2000, 0.0921144
+Resize Virtual memory usage, stl, 2000, 94851072
+Resize Physical memory usage, stl, 2000, 95551488
+Access after resize time, stl, 2000, 0.115594
+Access after resize Virtual memory usage, stl, 2000, 0
+Access after resize Physical memory usage, stl, 2000, 0
+Creation time, stl, 3000, 0.0576252
+Creation Virtual memory usage, stl, 3000, 72441856
+Creation Physical memory usage, stl, 3000, 72290304
+Access time, stl, 3000, 0.0601282
+Access Virtual memory usage, stl, 3000, 0
+Access Physical memory usage, stl, 3000, 0
+Resize time, stl, 3000, 0.206776
+Resize Virtual memory usage, stl, 3000, 217432064
+Resize Physical memory usage, stl, 3000, 216498176
+Access after resize time, stl, 3000, 0.22732
+Access after resize Virtual memory usage, stl, 3000, 0
+Access after resize Physical memory usage, stl, 3000, 0
+Creation time, stl, 3000, 0.0574867
+Creation Virtual memory usage, stl, 3000, 72445952
+Creation Physical memory usage, stl, 3000, 72290304
+Access time, stl, 3000, 0.0574273
+Access Virtual memory usage, stl, 3000, 0
+Access Physical memory usage, stl, 3000, 0
+Resize time, stl, 3000, 0.200049
+Resize Virtual memory usage, stl, 3000, 217432064
+Resize Physical memory usage, stl, 3000, 216498176
+Access after resize time, stl, 3000, 0.229247
+Access after resize Virtual memory usage, stl, 3000, 0
+Access after resize Physical memory usage, stl, 3000, 0
+Creation time, stl, 3000, 0.0583743
+Creation Virtual memory usage, stl, 3000, 72441856
+Creation Physical memory usage, stl, 3000, 72290304
+Access time, stl, 3000, 0.063502
+Access Virtual memory usage, stl, 3000, 0
+Access Physical memory usage, stl, 3000, 0
+Resize time, stl, 3000, 0.204627
+Resize Virtual memory usage, stl, 3000, 217436160
+Resize Physical memory usage, stl, 3000, 216498176
+Access after resize time, stl, 3000, 0.237345
+Access after resize Virtual memory usage, stl, 3000, 0
+Access after resize Physical memory usage, stl, 3000, 0
+Creation time, stl, 3000, 0.0578667
+Creation Virtual memory usage, stl, 3000, 72441856
+Creation Physical memory usage, stl, 3000, 72290304
+Access time, stl, 3000, 0.0583738
+Access Virtual memory usage, stl, 3000, 0
+Access Physical memory usage, stl, 3000, 0
+Resize time, stl, 3000, 0.215201
+Resize Virtual memory usage, stl, 3000, 217440256
+Resize Physical memory usage, stl, 3000, 216498176
+Access after resize time, stl, 3000, 0.230389
+Access after resize Virtual memory usage, stl, 3000, 0
+Access after resize Physical memory usage, stl, 3000, 0
+Creation time, stl, 3000, 0.0583082
+Creation Virtual memory usage, stl, 3000, 72441856
+Creation Physical memory usage, stl, 3000, 72290304
+Access time, stl, 3000, 0.0579368
+Access Virtual memory usage, stl, 3000, 0
+Access Physical memory usage, stl, 3000, 0
+Resize time, stl, 3000, 0.19953
+Resize Virtual memory usage, stl, 3000, 217432064
+Resize Physical memory usage, stl, 3000, 216498176
+Access after resize time, stl, 3000, 0.24039
+Access after resize Virtual memory usage, stl, 3000, 0
+Access after resize Physical memory usage, stl, 3000, 0
+Creation time, stl, 4000, 0.105477
+Creation Virtual memory usage, stl, 4000, 128819200
+Creation Physical memory usage, stl, 4000, 128397312
+Access time, stl, 4000, 0.102435
+Access Virtual memory usage, stl, 4000, 0
+Access Physical memory usage, stl, 4000, 0
+Resize time, stl, 4000, 0.356156
+Resize Virtual memory usage, stl, 4000, 386596864
+Resize Physical memory usage, stl, 4000, 384573440
+Access after resize time, stl, 4000, 0.412423
+Access after resize Virtual memory usage, stl, 4000, 0
+Access after resize Physical memory usage, stl, 4000, 0
+Creation time, stl, 4000, 0.100351
+Creation Virtual memory usage, stl, 4000, 128811008
+Creation Physical memory usage, stl, 4000, 128397312
+Access time, stl, 4000, 0.101713
+Access Virtual memory usage, stl, 4000, 0
+Access Physical memory usage, stl, 4000, 0
+Resize time, stl, 4000, 0.35521
+Resize Virtual memory usage, stl, 4000, 386600960
+Resize Physical memory usage, stl, 4000, 384573440
+Access after resize time, stl, 4000, 0.41292
+Access after resize Virtual memory usage, stl, 4000, 0
+Access after resize Physical memory usage, stl, 4000, 0
+Creation time, stl, 4000, 0.1035
+Creation Virtual memory usage, stl, 4000, 128823296
+Creation Physical memory usage, stl, 4000, 128397312
+Access time, stl, 4000, 0.110531
+Access Virtual memory usage, stl, 4000, 0
+Access Physical memory usage, stl, 4000, 0
+Resize time, stl, 4000, 0.355024
+Resize Virtual memory usage, stl, 4000, 386592768
+Resize Physical memory usage, stl, 4000, 384573440
+Access after resize time, stl, 4000, 0.407616
+Access after resize Virtual memory usage, stl, 4000, 0
+Access after resize Physical memory usage, stl, 4000, 0
+Creation time, stl, 4000, 0.101543
+Creation Virtual memory usage, stl, 4000, 128811008
+Creation Physical memory usage, stl, 4000, 128397312
+Access time, stl, 4000, 0.101471
+Access Virtual memory usage, stl, 4000, 0
+Access Physical memory usage, stl, 4000, 0
+Resize time, stl, 4000, 0.352567
+Resize Virtual memory usage, stl, 4000, 386596864
+Resize Physical memory usage, stl, 4000, 384573440
+Access after resize time, stl, 4000, 0.423484
+Access after resize Virtual memory usage, stl, 4000, 0
+Access after resize Physical memory usage, stl, 4000, 0
+Creation time, stl, 4000, 0.103804
+Creation Virtual memory usage, stl, 4000, 128815104
+Creation Physical memory usage, stl, 4000, 128397312
+Access time, stl, 4000, 0.103667
+Access Virtual memory usage, stl, 4000, 0
+Access Physical memory usage, stl, 4000, 0
+Resize time, stl, 4000, 0.358598
+Resize Virtual memory usage, stl, 4000, 386592768
+Resize Physical memory usage, stl, 4000, 384573440
+Access after resize time, stl, 4000, 0.440016
+Access after resize Virtual memory usage, stl, 4000, 0
+Access after resize Physical memory usage, stl, 4000, 0
+Creation time, stl, 5000, 0.158254
+Creation Virtual memory usage, stl, 5000, 201019392
+Creation Physical memory usage, stl, 5000, 200519680
+Access time, stl, 5000, 0.163451
+Access Virtual memory usage, stl, 5000, 0
+Access Physical memory usage, stl, 5000, 0
+Resize time, stl, 5000, 0.552949
+Resize Virtual memory usage, stl, 5000, 604340224
+Resize Physical memory usage, stl, 5000, 601092096
+Access after resize time, stl, 5000, 0.637536
+Access after resize Virtual memory usage, stl, 5000, 0
+Access after resize Physical memory usage, stl, 5000, 0
+Creation time, stl, 5000, 0.156141
+Creation Virtual memory usage, stl, 5000, 201027584
+Creation Physical memory usage, stl, 5000, 200519680
+Access time, stl, 5000, 0.160965
+Access Virtual memory usage, stl, 5000, 0
+Access Physical memory usage, stl, 5000, 0
+Resize time, stl, 5000, 0.56128
+Resize Virtual memory usage, stl, 5000, 604336128
+Resize Physical memory usage, stl, 5000, 601092096
+Access after resize time, stl, 5000, 0.64088
+Access after resize Virtual memory usage, stl, 5000, 0
+Access after resize Physical memory usage, stl, 5000, 0
+Creation time, stl, 5000, 0.156573
+Creation Virtual memory usage, stl, 5000, 201023488
+Creation Physical memory usage, stl, 5000, 200519680
+Access time, stl, 5000, 0.158208
+Access Virtual memory usage, stl, 5000, 0
+Access Physical memory usage, stl, 5000, 0
+Resize time, stl, 5000, 0.574399
+Resize Virtual memory usage, stl, 5000, 604340224
+Resize Physical memory usage, stl, 5000, 601092096
+Access after resize time, stl, 5000, 0.640013
+Access after resize Virtual memory usage, stl, 5000, 0
+Access after resize Physical memory usage, stl, 5000, 0
+Creation time, stl, 5000, 0.157863
+Creation Virtual memory usage, stl, 5000, 201023488
+Creation Physical memory usage, stl, 5000, 200519680
+Access time, stl, 5000, 0.160773
+Access Virtual memory usage, stl, 5000, 0
+Access Physical memory usage, stl, 5000, 0
+Resize time, stl, 5000, 0.555909
+Resize Virtual memory usage, stl, 5000, 604336128
+Resize Physical memory usage, stl, 5000, 601092096
+Access after resize time, stl, 5000, 0.643443
+Access after resize Virtual memory usage, stl, 5000, 0
+Access after resize Physical memory usage, stl, 5000, 0
+Creation time, stl, 5000, 0.156853
+Creation Virtual memory usage, stl, 5000, 201019392
+Creation Physical memory usage, stl, 5000, 200519680
+Access time, stl, 5000, 0.158118
+Access Virtual memory usage, stl, 5000, 0
+Access Physical memory usage, stl, 5000, 0
+Resize time, stl, 5000, 0.555833
+Resize Virtual memory usage, stl, 5000, 604340224
+Resize Physical memory usage, stl, 5000, 601092096
+Access after resize time, stl, 5000, 0.642675
+Access after resize Virtual memory usage, stl, 5000, 0
+Access after resize Physical memory usage, stl, 5000, 0
+Creation time, stl, 6000, 0.231298
+Creation Virtual memory usage, stl, 6000, 289959936
+Creation Physical memory usage, stl, 6000, 288624640
+Access time, stl, 6000, 0.232498
+Access Virtual memory usage, stl, 6000, 0
+Access Physical memory usage, stl, 6000, 0
+Resize time, stl, 6000, 0.845911
+Resize Virtual memory usage, stl, 6000, 871333888
+Resize Physical memory usage, stl, 6000, 864927744
+Access after resize time, stl, 6000, 0.913379
+Access after resize Virtual memory usage, stl, 6000, 0
+Access after resize Physical memory usage, stl, 6000, 0
+Creation time, stl, 6000, 0.224591
+Creation Virtual memory usage, stl, 6000, 289955840
+Creation Physical memory usage, stl, 6000, 288624640
+Access time, stl, 6000, 0.267494
+Access Virtual memory usage, stl, 6000, 0
+Access Physical memory usage, stl, 6000, 0
+Resize time, stl, 6000, 0.83103
+Resize Virtual memory usage, stl, 6000, 871337984
+Resize Physical memory usage, stl, 6000, 864927744
+Access after resize time, stl, 6000, 0.91241
+Access after resize Virtual memory usage, stl, 6000, 0
+Access after resize Physical memory usage, stl, 6000, 0
+Creation time, stl, 6000, 0.223638
+Creation Virtual memory usage, stl, 6000, 289959936
+Creation Physical memory usage, stl, 6000, 288624640
+Access time, stl, 6000, 0.284765
+Access Virtual memory usage, stl, 6000, 0
+Access Physical memory usage, stl, 6000, 0
+Resize time, stl, 6000, 0.809879
+Resize Virtual memory usage, stl, 6000, 871337984
+Resize Physical memory usage, stl, 6000, 864927744
+Access after resize time, stl, 6000, 0.914352
+Access after resize Virtual memory usage, stl, 6000, 0
+Access after resize Physical memory usage, stl, 6000, 0
+Creation time, stl, 6000, 0.290691
+Creation Virtual memory usage, stl, 6000, 289955840
+Creation Physical memory usage, stl, 6000, 288624640
+Access time, stl, 6000, 0.227192
+Access Virtual memory usage, stl, 6000, 0
+Access Physical memory usage, stl, 6000, 0
+Resize time, stl, 6000, 0.810657
+Resize Virtual memory usage, stl, 6000, 871337984
+Resize Physical memory usage, stl, 6000, 864927744
+Access after resize time, stl, 6000, 0.915727
+Access after resize Virtual memory usage, stl, 6000, 0
+Access after resize Physical memory usage, stl, 6000, 0
+Creation time, stl, 6000, 0.22854
+Creation Virtual memory usage, stl, 6000, 289959936
+Creation Physical memory usage, stl, 6000, 288624640
+Access time, stl, 6000, 0.232965
+Access Virtual memory usage, stl, 6000, 0
+Access Physical memory usage, stl, 6000, 0
+Resize time, stl, 6000, 0.914666
+Resize Virtual memory usage, stl, 6000, 871333888
+Resize Physical memory usage, stl, 6000, 864927744
+Access after resize time, stl, 6000, 0.910029
+Access after resize Virtual memory usage, stl, 6000, 0
+Access after resize Physical memory usage, stl, 6000, 0
+Creation time, stl, 7000, 0.307628
+Creation Virtual memory usage, stl, 7000, 394452992
+Creation Physical memory usage, stl, 7000, 392716288
+Access time, stl, 7000, 0.373469
+Access Virtual memory usage, stl, 7000, 0
+Access Physical memory usage, stl, 7000, 0
+Resize time, stl, 7000, 1.0905
+Resize Virtual memory usage, stl, 7000, 1183903744
+Resize Physical memory usage, stl, 7000, 1178476544
+Access after resize time, stl, 7000, 1.2442
+Access after resize Virtual memory usage, stl, 7000, 0
+Access after resize Physical memory usage, stl, 7000, 0
+Creation time, stl, 7000, 0.318797
+Creation Virtual memory usage, stl, 7000, 394457088
+Creation Physical memory usage, stl, 7000, 392716288
+Access time, stl, 7000, 0.342836
+Access Virtual memory usage, stl, 7000, 0
+Access Physical memory usage, stl, 7000, 0
+Resize time, stl, 7000, 1.11517
+Resize Virtual memory usage, stl, 7000, 1183899648
+Resize Physical memory usage, stl, 7000, 1178476544
+Access after resize time, stl, 7000, 1.25972
+Access after resize Virtual memory usage, stl, 7000, 0
+Access after resize Physical memory usage, stl, 7000, 0
+Creation time, stl, 7000, 0.314669
+Creation Virtual memory usage, stl, 7000, 394452992
+Creation Physical memory usage, stl, 7000, 392716288
+Access time, stl, 7000, 0.323174
+Access Virtual memory usage, stl, 7000, 0
+Access Physical memory usage, stl, 7000, 0
+Resize time, stl, 7000, 1.08432
+Resize Virtual memory usage, stl, 7000, 1183899648
+Resize Physical memory usage, stl, 7000, 1178476544
+Access after resize time, stl, 7000, 1.24879
+Access after resize Virtual memory usage, stl, 7000, 0
+Access after resize Physical memory usage, stl, 7000, 0
+Creation time, stl, 7000, 0.331757
+Creation Virtual memory usage, stl, 7000, 394452992
+Creation Physical memory usage, stl, 7000, 392716288
+Access time, stl, 7000, 0.310141
+Access Virtual memory usage, stl, 7000, 0
+Access Physical memory usage, stl, 7000, 0
+Resize time, stl, 7000, 1.08677
+Resize Virtual memory usage, stl, 7000, 1183903744
+Resize Physical memory usage, stl, 7000, 1178476544
+Access after resize time, stl, 7000, 1.24206
+Access after resize Virtual memory usage, stl, 7000, 0
+Access after resize Physical memory usage, stl, 7000, 0
+Creation time, stl, 7000, 0.305162
+Creation Virtual memory usage, stl, 7000, 394461184
+Creation Physical memory usage, stl, 7000, 392716288
+Access time, stl, 7000, 0.313375
+Access Virtual memory usage, stl, 7000, 0
+Access Physical memory usage, stl, 7000, 0
+Resize time, stl, 7000, 1.08686
+Resize Virtual memory usage, stl, 7000, 1183899648
+Resize Physical memory usage, stl, 7000, 1178476544
+Access after resize time, stl, 7000, 1.24221
+Access after resize Virtual memory usage, stl, 7000, 0
+Access after resize Physical memory usage, stl, 7000, 0
+Creation time, stl, 8000, 0.395893
+Creation Virtual memory usage, stl, 8000, 515612672
+Creation Physical memory usage, stl, 8000, 512839680
+Access time, stl, 8000, 0.415632
+Access Virtual memory usage, stl, 8000, 0
+Access Physical memory usage, stl, 8000, 0
+Resize time, stl, 8000, 1.43398
+Resize Virtual memory usage, stl, 8000, 1538367488
+Resize Physical memory usage, stl, 8000, 1536811008
+Access after resize time, stl, 8000, 1.63276
+Access after resize Virtual memory usage, stl, 8000, 0
+Access after resize Physical memory usage, stl, 8000, 0
+Creation time, stl, 8000, 0.397126
+Creation Virtual memory usage, stl, 8000, 515608576
+Creation Physical memory usage, stl, 8000, 512839680
+Access time, stl, 8000, 0.411014
+Access Virtual memory usage, stl, 8000, 0
+Access Physical memory usage, stl, 8000, 0
+Resize time, stl, 8000, 1.47718
+Resize Virtual memory usage, stl, 8000, 1538371584
+Resize Physical memory usage, stl, 8000, 1536811008
+Access after resize time, stl, 8000, 1.62519
+Access after resize Virtual memory usage, stl, 8000, 0
+Access after resize Physical memory usage, stl, 8000, 0
+Creation time, stl, 8000, 0.3996
+Creation Virtual memory usage, stl, 8000, 515608576
+Creation Physical memory usage, stl, 8000, 512839680
+Access time, stl, 8000, 0.424109
+Access Virtual memory usage, stl, 8000, 0
+Access Physical memory usage, stl, 8000, 0
+Resize time, stl, 8000, 1.44738
+Resize Virtual memory usage, stl, 8000, 1538371584
+Resize Physical memory usage, stl, 8000, 1536811008
+Access after resize time, stl, 8000, 1.62824
+Access after resize Virtual memory usage, stl, 8000, 0
+Access after resize Physical memory usage, stl, 8000, 0
+Creation time, stl, 8000, 0.396007
+Creation Virtual memory usage, stl, 8000, 515608576
+Creation Physical memory usage, stl, 8000, 512839680
+Access time, stl, 8000, 0.426113
+Access Virtual memory usage, stl, 8000, 0
+Access Physical memory usage, stl, 8000, 0
+Resize time, stl, 8000, 1.45157
+Resize Virtual memory usage, stl, 8000, 1538371584
+Resize Physical memory usage, stl, 8000, 1536811008
+Access after resize time, stl, 8000, 1.62077
+Access after resize Virtual memory usage, stl, 8000, 0
+Access after resize Physical memory usage, stl, 8000, 0
+Creation time, stl, 8000, 0.396295
+Creation Virtual memory usage, stl, 8000, 515608576
+Creation Physical memory usage, stl, 8000, 512839680
+Access time, stl, 8000, 0.435733
+Access Virtual memory usage, stl, 8000, 0
+Access Physical memory usage, stl, 8000, 0
+Resize time, stl, 8000, 1.4467
+Resize Virtual memory usage, stl, 8000, 1538371584
+Resize Physical memory usage, stl, 8000, 1536811008
+Access after resize time, stl, 8000, 1.6229
+Access after resize Virtual memory usage, stl, 8000, 0
+Access after resize Physical memory usage, stl, 8000, 0
+Creation time, stl, 9000, 0.513079
+Creation Virtual memory usage, stl, 9000, 650997760
+Creation Physical memory usage, stl, 9000, 649056256
+Access time, stl, 9000, 0.602522
+Access Virtual memory usage, stl, 9000, 0
+Access Physical memory usage, stl, 9000, 0
+Resize time, stl, 9000, 1.79119
+Resize Virtual memory usage, stl, 9000, 1963130880
+Resize Physical memory usage, stl, 9000, 1948717056
+Access after resize time, stl, 9000, 2.0571
+Access after resize Virtual memory usage, stl, 9000, 0
+Access after resize Physical memory usage, stl, 9000, 0
+Creation time, stl, 9000, 0.50295
+Creation Virtual memory usage, stl, 9000, 650997760
+Creation Physical memory usage, stl, 9000, 649056256
+Access time, stl, 9000, 0.619566
+Access Virtual memory usage, stl, 9000, 0
+Access Physical memory usage, stl, 9000, 0
+Resize time, stl, 9000, 1.79358
+Resize Virtual memory usage, stl, 9000, 1963139072
+Resize Physical memory usage, stl, 9000, 1948717056
+Access after resize time, stl, 9000, 2.0558
+Access after resize Virtual memory usage, stl, 9000, 0
+Access after resize Physical memory usage, stl, 9000, 0
+Creation time, stl, 9000, 0.557972
+Creation Virtual memory usage, stl, 9000, 651001856
+Creation Physical memory usage, stl, 9000, 649056256
+Access time, stl, 9000, 0.593676
+Access Virtual memory usage, stl, 9000, 0
+Access Physical memory usage, stl, 9000, 0
+Resize time, stl, 9000, 1.79594
+Resize Virtual memory usage, stl, 9000, 1963130880
+Resize Physical memory usage, stl, 9000, 1948717056
+Access after resize time, stl, 9000, 2.05404
+Access after resize Virtual memory usage, stl, 9000, 0
+Access after resize Physical memory usage, stl, 9000, 0
+Creation time, stl, 9000, 0.526612
+Creation Virtual memory usage, stl, 9000, 651001856
+Creation Physical memory usage, stl, 9000, 649056256
+Access time, stl, 9000, 0.521392
+Access Virtual memory usage, stl, 9000, 0
+Access Physical memory usage, stl, 9000, 0
+Resize time, stl, 9000, 1.7893
+Resize Virtual memory usage, stl, 9000, 1963130880
+Resize Physical memory usage, stl, 9000, 1948721152
+Access after resize time, stl, 9000, 2.05555
+Access after resize Virtual memory usage, stl, 9000, 0
+Access after resize Physical memory usage, stl, 9000, 0
+Creation time, stl, 9000, 0.650292
+Creation Virtual memory usage, stl, 9000, 650997760
+Creation Physical memory usage, stl, 9000, 649056256
+Access time, stl, 9000, 0.569882
+Access Virtual memory usage, stl, 9000, 0
+Access Physical memory usage, stl, 9000, 0
+Resize time, stl, 9000, 1.79615
+Resize Virtual memory usage, stl, 9000, 1963134976
+Resize Physical memory usage, stl, 9000, 1948717056
+Access after resize time, stl, 9000, 2.053
+Access after resize Virtual memory usage, stl, 9000, 0
+Access after resize Physical memory usage, stl, 9000, 0
+Creation time, stl, 10000, 0.677266
+Creation Virtual memory usage, stl, 10000, 805515264
+Creation Physical memory usage, stl, 10000, 801062912
+Access time, stl, 10000, 0.637738
+Access Virtual memory usage, stl, 10000, 0
+Access Physical memory usage, stl, 10000, 0
+Resize time, stl, 10000, 2.24326
+Resize Virtual memory usage, stl, 10000, 2415734784
+Resize Physical memory usage, stl, 10000, 2402013184
+Access after resize time, stl, 10000, 2.55696
+Access after resize Virtual memory usage, stl, 10000, 0
+Access after resize Physical memory usage, stl, 10000, 0
+Creation time, stl, 10000, 0.62544
+Creation Virtual memory usage, stl, 10000, 805511168
+Creation Physical memory usage, stl, 10000, 801062912
+Access time, stl, 10000, 0.746378
+Access Virtual memory usage, stl, 10000, 0
+Access Physical memory usage, stl, 10000, 0
+Resize time, stl, 10000, 2.21324
+Resize Virtual memory usage, stl, 10000, 2415738880
+Resize Physical memory usage, stl, 10000, 2402013184
+Access after resize time, stl, 10000, 2.53105
+Access after resize Virtual memory usage, stl, 10000, 0
+Access after resize Physical memory usage, stl, 10000, 0
+Creation time, stl, 10000, 0.66429
+Creation Virtual memory usage, stl, 10000, 805515264
+Creation Physical memory usage, stl, 10000, 801062912
+Access time, stl, 10000, 0.650883
+Access Virtual memory usage, stl, 10000, 0
+Access Physical memory usage, stl, 10000, 0
+Resize time, stl, 10000, 2.22685
+Resize Virtual memory usage, stl, 10000, 2415738880
+Resize Physical memory usage, stl, 10000, 2402013184
+Access after resize time, stl, 10000, 2.54156
+Access after resize Virtual memory usage, stl, 10000, 0
+Access after resize Physical memory usage, stl, 10000, 0
+Creation time, stl, 10000, 0.66596
+Creation Virtual memory usage, stl, 10000, 805511168
+Creation Physical memory usage, stl, 10000, 801062912
+Access time, stl, 10000, 0.668865
+Access Virtual memory usage, stl, 10000, 0
+Access Physical memory usage, stl, 10000, 0
+Resize time, stl, 10000, 2.22074
+Resize Virtual memory usage, stl, 10000, 2415738880
+Resize Physical memory usage, stl, 10000, 2402013184
+Access after resize time, stl, 10000, 2.54037
+Access after resize Virtual memory usage, stl, 10000, 0
+Access after resize Physical memory usage, stl, 10000, 0
+Creation time, stl, 10000, 0.622808
+Creation Virtual memory usage, stl, 10000, 805515264
+Creation Physical memory usage, stl, 10000, 801062912
+Access time, stl, 10000, 0.727004
+Access Virtual memory usage, stl, 10000, 0
+Access Physical memory usage, stl, 10000, 0
+Resize time, stl, 10000, 2.21632
+Resize Virtual memory usage, stl, 10000, 2415734784
+Resize Physical memory usage, stl, 10000, 2402013184
+Access after resize time, stl, 10000, 2.54153
+Access after resize Virtual memory usage, stl, 10000, 0
+Access after resize Physical memory usage, stl, 10000, 0

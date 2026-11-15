@@ -35,3 +35,6 @@ To generate the plots from the `mdab.csv` data:
 ## Output
 
 The `plot.py` script will create a directory named `plots/` (if it doesn't already exist) and save the generated plots as PDF and SVG files within this directory. Each plot visualizes the performance of a specific operation across different libraries and matrix sizes.
+
+## Publication
+- Y. Hadjadj, C. M. A. Zouaoui and N. Taleb, “Efficiency and Memory Utilization Benchmarking of C++ Multidimensional Array Libraries: A Comparative Study,” *4th Journées Doctorales en Génie Électrique (JDGE 2023)*, Sidi Bel Abbès, Algeria, 28–29 Nov. 2023. [Event page](https://www.univ-sba.dz/ge/fr/les-quatriemes-journees-doctorales-en-genie-electrique28-29-novembre-2023/) · [Abstract book](https://www.univ-sba.dz/ge/wp-content/uploads/2026/03/4%C2%B0-Journees-doctorales-en-genie-electrique-2023.pdf) (p. 97)
